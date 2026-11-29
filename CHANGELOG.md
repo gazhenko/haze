@@ -2,6 +2,10 @@
 
 What each release added, newest first. Every release's notes, downloads and validation are on the [releases page](https://github.com/gazhenko/haze/releases).
 
+## 1.1.4: steady loading, safe graphics settings and plainer signs
+
+Fixes from a playthrough on a 3440 × 1440 Linux desktop. The island no longer flickers into view while it loads. Stepping through graphics presets no longer stalls the game or changes the display, and the Steam Deck preset is offered only on a Steam Deck. High holds 60 fps at 3440 × 1440 on an RTX 3080, and Cinematic is labelled as the heavy preset for stills. The Company's slogan is retired from the island's signs in favour of plain period lettering.
+
 ## 1.1.3: one held evening, and a faster bath hall
 
 Morrow stays in its held evening until the end of Act VIII: a finished round stops the rain over its district and leaves a lit, local change there, and morning comes only over Elias's rowboat. The cove entrance to the Baths no longer jumps in light or fog. The bath hall draws fewer shadows and runs faster.

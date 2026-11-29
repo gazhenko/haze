@@ -1,13 +1,13 @@
 {
-  "version": "v1.1.3",
+  "version": "v1.1.4",
   "scene_source_sha256": "5be0231c49ede5379671b60db692a92c967ca789eaf792bdda0e72436403ee38",
   "artifacts": [
     {
-      "file": "Haze-v1.1.3-macOS-universal.zip",
-      "bytes": 1762557880,
-      "sha256": "5c2443350ffe2b83d6539255c8f91f3a38365435db59ee80f28c7bdb64ec4e9d",
+      "file": "Haze-v1.1.4-macOS-universal.zip",
+      "bytes": 1762573940,
+      "sha256": "b860eb7d3e92d950d2ffadb307734a8e891d8807d1d58b032caa633f10c8752a",
       "verification": "native-walkthrough-passed",
-      "player_sha256": "8999dfad85cdc7b936039a01c4244ad2cc84c1c53ab78c8650355f07ba7d9721",
+      "player_sha256": "6148ec8c410e20879fb137a7e84bb48b3a5a25ff939ff3d25651bdb374ac0d8c",
       "native_verified_architectures": [
         "arm64"
       ],
@@ -19,9 +19,9 @@
       "notarized": false
     },
     {
-      "file": "Haze-v1.1.3-Windows-x64.zip",
-      "bytes": 1761177439,
-      "sha256": "5e133a5a319d2b8592bd52583996e8da468aa1a640919d59b5da6d4a39100acb",
+      "file": "Haze-v1.1.4-Windows-x64.zip",
+      "bytes": 1761192330,
+      "sha256": "2cd5b8f1b249a9a734b14e430e1c35ace363b76ad2f1b45d7535048010688033",
       "verification": "runtime-unverified",
       "player_sha256": "4c9dd8b513f3d5cbb03500871ee3c18e9e9bc497c23df7956242b40bf0efe2d9",
       "native_verified_architectures": [],
@@ -40,9 +40,9 @@
       }
     },
     {
-      "file": "Haze-v1.1.3-Linux-x64.tar.gz",
-      "bytes": 1760271194,
-      "sha256": "b25f9f6cc946561620663e59d84bf970c81e1af208ade7e42a075e32b6d843fc",
+      "file": "Haze-v1.1.4-Linux-x64.tar.gz",
+      "bytes": 1760232225,
+      "sha256": "54df796323dfa08218c8d5f23f5ec11820610cd5ec1e0db4808654a9a6b921cf",
       "verification": "native-walkthrough-passed",
       "player_sha256": "8027f7d1f9ae7dacfc826fb218adcc1ae7464af098a8a59397e7531c0f7ec0bc",
       "native_verified_architectures": [
