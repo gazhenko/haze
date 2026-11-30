@@ -2,6 +2,10 @@
 
 What each release added, newest first. Every release's notes, downloads and validation are on the [releases page](https://github.com/gazhenko/haze/releases).
 
+## 1.1.6: a frame-rate counter
+
+Settings › Graphics › Display has a new option, Frame-rate counter. When chosen, the frame rate is shown in the top-left corner, with the frame time if wanted. It is off by default.
+
 ## 1.1.5: the village's south shore
 
 Two fixes from a playthrough. South of the village quay, a wedge of turquoise sea no longer runs up the shingle: the shore there now falls to the water over a short bank lined with boulders, and the waterline stays put. Shallow water keeps to the evening's greys instead of standing out turquoise. The card that ends the Baths' round offers only the way on.
