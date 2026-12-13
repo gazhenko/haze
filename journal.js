@@ -51,6 +51,7 @@ for (const compare of document.querySelectorAll('.compare')) {
 const match = document.querySelector('.match');
 if (match && !chapterList.hidden) {
   const control = match.querySelector('.swap');
+  const together = match.querySelector('.together');
   const pairs = match.dataset.pairs.trim().split(/\s+/).map(s => s.split(',').map(Number));
   function pairedTime() {
     const t = reel.currentTime;
@@ -61,10 +62,63 @@ if (match && !chapterList.hidden) {
   function labelSwap() {
     const destination = pairedTime();
     control.disabled = destination === null;
+    together.disabled = destination === null && !dual;
     const label = destination === null ? 'One take in this scene'
       : destination < reel.currentTime ? 'Switch to before' : 'Switch to after';
     if (control.textContent !== label) control.textContent = label;
   }
+  // Both views come from the same film. Only the original player owns
+  // the sound, subtitles, timeline and deep link. Leave the second decoder
+  // unloaded until a viewer asks for it.
+  const screen = document.querySelector('#film');
+  let dual=false, companion;
+  function setDual(enabled) {
+    dual=enabled;
+    together.setAttribute('aria-pressed',String(enabled));
+    if (enabled && !companion) {
+      companion=document.createElement('video');
+      companion.muted=true;
+      companion.playsInline=true;
+      companion.setAttribute('aria-hidden','true');
+      companion.setAttribute('tabindex','-1');
+      companion.src=reel.currentSrc || reel.querySelector('source').src;
+      companion.addEventListener('loadedmetadata',()=>sync(true));
+      companion.addEventListener('error',()=>{
+        setDual(false);
+        together.textContent='Second view unavailable';
+        together.hidden=true;
+      });
+      screen.insertBefore(companion,start);
+    }
+    labelSwap();
+    sync(true);
+  }
+  function sync(exact) {
+    if (!companion) return;
+    const t=pairedTime();
+    const visible=dual && t!==null;
+    screen.classList.toggle('dual',visible);
+    companion.hidden=!visible;
+    if (!visible) {
+      if (!companion.paused) companion.pause();
+      return;
+    }
+    companion.classList.toggle('earlier',t<reel.currentTime);
+    const stopped=reel.paused || reel.seeking;
+    if (stopped && !companion.paused) companion.pause();
+    companion.playbackRate=reel.playbackRate;
+    if (exact || Math.abs(t-companion.currentTime)>(stopped ? .001 : .067)) companion.currentTime=t;
+    if (!stopped && companion.paused) {
+      companion.play().catch(error=>{
+        if (error.name!=='AbortError') setDual(false);
+      });
+    }
+  }
+  together.addEventListener('click',()=>setDual(!dual));
+  for (const event of ['pause','playing','ratechange','seeked','seeking']) {
+    reel.addEventListener(event,()=>sync(true));
+  }
+  reel.addEventListener('timeupdate',()=>sync(false));
   control.addEventListener('click', () => {
     const destination = pairedTime();
     if (destination === null) return;
@@ -82,6 +136,9 @@ if (match && !chapterList.hidden) {
 const inspection = document.querySelector('.inspection');
 if (inspection && !chapterList.hidden) {
   const label = inspection.querySelector('output');
+  const half = inspection.querySelector('.half');
+  half.addEventListener('click',()=>{reel.playbackRate=reel.playbackRate===.5?1:.5;});
+  reel.addEventListener('ratechange',()=>half.setAttribute('aria-pressed',String(reel.playbackRate===.5)));
   const moment = inspection.querySelector('.moment');
   // The site's front page changes with each release. Keep shared links on
   // the named page so they will still point at this film after the next one.

@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#101617">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="journal.css?v=4">
-  <script src="journal.js?v=3" defer></script>
+  <link rel="stylesheet" href="journal.css?v=5">
+  <script src="journal.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the film</a>
@@ -18,12 +18,21 @@
     <div class="eyebrow">Development journal</div>
     <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
   </header>
-  <nav class="reels shell" aria-label="All films"><a href="people.html">01 &nbsp; The cast</a>
-    <a href="sound.html">02 &nbsp; Sound and movement</a>
-    <a href="caves.html">03 &nbsp; Sea caves</a>
-    <a href="voices.html" aria-current="page">04 &nbsp; Faces in motion</a>
-    <a href="letter.html">05 &nbsp; Late scene · spoilers</a>
-    <a href="rooms.html">06 &nbsp; Rooms</a></nav>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 7 films</summary>
+      <div class="archive">
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html" aria-current="page"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="pace.html">Latest · The walk</a>
+  </nav>
   <main class="shell" id="main">
     <div class="intro">
       <div>
@@ -55,6 +64,7 @@
       <button data-time="26.5"><time>00:26.5</time> Ada · after</button>
     </nav>
     <div class="match" data-pairs="0,4.5 9,6 21,5.5" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
       <button class="swap" type="button">Switch to after</button>
       <span>Pause and switch takes to see the same frame in each build.</span>
     </div>
@@ -62,6 +72,7 @@
       <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
       <output aria-label="Time in the film" aria-live="off">00:00.00</output>
       <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
       <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
     </div>
     <section class="detail" aria-labelledby="compare">

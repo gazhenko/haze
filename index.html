@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haze · A sound next door</title>
-  <meta name="description" content="The telegraph starts. Someone crosses the boards behind the wall. Three rooms in Haze, before and after.">
+  <title>Haze · Across the tiles</title>
+  <meta name="description" content="Ruth and Mara cross the winter garden in Haze. Compare the earlier walk with a new one drawn from human motion capture.">
   <meta name="theme-color" content="#101617">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="journal.css?v=4">
-  <script src="journal.js?v=3" defer></script>
+  <link rel="stylesheet" href="journal.css?v=5">
+  <script src="journal.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the film</a>
@@ -18,43 +18,51 @@
     <div class="eyebrow">Development journal</div>
     <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
   </header>
-  <nav class="reels shell" aria-label="All films"><a href="people.html">01 &nbsp; The cast</a>
-    <a href="sound.html">02 &nbsp; Sound and movement</a>
-    <a href="caves.html">03 &nbsp; Sea caves</a>
-    <a href="voices.html">04 &nbsp; Faces in motion</a>
-    <a href="letter.html">05 &nbsp; Late scene · spoilers</a>
-    <a href="rooms.html" aria-current="page">06 &nbsp; Rooms</a></nav>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 7 films</summary>
+      <div class="archive">
+        <a href="pace.html" aria-current="page"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="pace.html">Latest · The walk</a>
+  </nav>
   <main class="shell" id="main">
     <div class="intro">
       <div>
-        <p class="eyebrow edition">Reel 06 <span></span> The post office, surgery and cottage</p>
-        <h1>A sound next door</h1>
+        <p class="eyebrow edition">Reel 07 <span></span> The winter garden</p>
+        <h1>Across the tiles</h1>
       </div>
-      <p class="dek">Ada has left a pencil and a cup of tea by the telegraph. Play the first tape and listen past the clicks. Three steps cross the room next door.</p>
+      <p class="dek">Ruth sets off first. Mara follows, turning to look at her. Watch the heel of Mara’s shoe rise as she rolls her weight onto the ball of her foot.</p>
     </div>
     <figure class="screen" id="film">
-      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/rooms-poster.jpg" aria-label="Three rooms before and after. The telegraph turns, a shadow falls across a surgery wall and two cups sit beside a bundle of letters.">
-        <source src="media/rooms.mp4" type="video/mp4">
-        <track src="media/rooms.vtt" kind="captions" srclang="en" label="English">
-        <a href="media/rooms.mp4">Watch the comparison film</a>
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/pace-poster.jpg" aria-label="A walk seen twice from the aisle and twice at floor level. Each pair shows the earlier walk followed by the revised one.">
+        <source src="media/pace.mp4" type="video/mp4">
+        <track src="media/pace.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/pace.mp4">Watch the comparison film</a>
       </video>
       <button class="play" type="button" aria-label="Play the comparison film" hidden>
         <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
       </button>
     </figure>
     <div class="caption">
-      <span>In-game audio <i>·</i> 50 seconds <i>·</i> Stereo</span>
-      <a href="media/rooms.mp4" download>Download film ↓</a>
+      <span>In-game audio <i>·</i> 26 seconds <i>·</i> Stereo</span>
+      <a href="media/pace.mp4" download>Download film ↓</a>
     </div>
     <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
-      <button data-time="0"><time>00:00</time> Office · before</button>
-      <button data-time="11.5"><time>00:11.5</time> Office · after</button>
-      <button data-time="23"><time>00:23</time> Surgery · before</button>
-      <button data-time="29.5"><time>00:29.5</time> Surgery · after</button>
-      <button data-time="36"><time>00:36</time> Cottage · before</button>
-      <button data-time="43"><time>00:43</time> Cottage · after</button>
+      <button data-time="0"><time>00:00</time> Aisle · before</button>
+      <button data-time="6.5"><time>00:06.5</time> Aisle · after</button>
+      <button data-time="13"><time>00:13</time> Floor · before</button>
+      <button data-time="19.5"><time>00:19.5</time> Floor · after</button>
     </nav>
-    <div class="match" data-pairs="0,11.5 23,6.5 36,7" hidden>
+    <div class="match" data-pairs="0,6.5 13,6.5" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
       <button class="swap" type="button">Switch to after</button>
       <span>Pause and switch takes to see the same frame in each build.</span>
     </div>
@@ -62,33 +70,34 @@
       <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
       <output aria-label="Time in the film" aria-live="off">00:00.00</output>
       <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
       <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
     </div>
     <section class="detail" aria-labelledby="compare">
       <div class="note">
         <p class="eyebrow">A closer look</p>
-        <h2 id="compare">A warning on paper</h2>
-        <p>The brass plate used to hide the mechanism. Now you can see the small wheel turning against the two larger ones. Follow the paper over the top of the reel and down past the pin.</p>
+        <h2 id="compare">A turn in the aisle</h2>
+        <p>Look at the back of Mara’s skirt as her knee bends. The front moves over the leading leg, the back follows the other calf, and the folds take a moment to settle.</p>
         <p>Drag the divider or use the arrow keys.</p>
       </div>
       <div>
         <div class="compare">
-          <img src="media/sounder-after.jpg" alt="An open brass register on a wooden base. A china cup and a magnifying glass sit to the left." width="1600" height="900" loading="lazy">
-          <img class="prior" src="media/sounder-before.jpg" alt="The original register with a solid brass plate and an unmarked reel." width="1600" height="900" loading="lazy">
+          <img src="media/soles-after.jpg" alt="Mara mid-step, the edge of her green skirt falling around the bent knee." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/soles-before.jpg" alt="Mara mid-step in the earlier build, with the fabric stretching between her legs." width="1600" height="900" loading="lazy">
           <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
           <span class="tag left">Before</span><span class="tag right">After</span>
           <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
         </div>
-        <div class="caption"><span>Act II <i>·</i> The telegraph office</span><span><a href="media/sounder-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/sounder-after.jpg">After</a></span></div>
+        <div class="caption"><span>Act V <i>·</i> The winter garden</span><span><a href="media/soles-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/soles-after.jpg">After</a></span></div>
       </div>
     </section>
     <section class="notes" aria-labelledby="changes">
-      <h2 id="changes">What they left behind</h2>
-      <div><h3>Ada’s desk</h3><p>The message starts with three short strokes. The strings come in with the first one. Turn the sound up a little at 00:16 and listen for the floorboard creaking behind you.</p></div>
-      <div><h3>The surgery</h3><p>Look just to the right of the microscope. The lamp at the end of the table throws the shadow of a pair of crutches almost to the curtain rail.</p></div>
-      <div><h3>The cottage</h3><p>Someone had company. There are cups on opposite sides of the table, with four letters tied up between them. The next sheet is still on the writing desk.</p></div>
+      <h2 id="changes">The weight of a step</h2>
+      <div><h3>The shoulders</h3><p>Follow one wrist in the wide shot. Its swing comes from the shoulder, with a slight delay at the elbow. The head stays fairly level as the hips rise and fall.</p></div>
+      <div><h3>The feet</h3><p>At floor level, pick a grout line near a heel. Try half speed and follow the heel until the foot leaves the ground.</p></div>
+      <div><h3>The cloth</h3><p>The old skirt followed the thigh closest to each seam. Now the wool hangs from the waist, with a little extra weight at the turned hem.</p></div>
     </section>
-    <p class="method">Each pair follows the same camera path in two Mac builds. The sound comes from the game. The warning, music and footsteps all start from the same press. Pause on either take and switch to the other to compare the same instant.</p>
+    <p class="method">Both Mac builds use the same camera paths and recorded dialogue. The earlier take is from the preceding character study. The walk uses twelve strides from three recordings. The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.</p>
   </main>
   <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
 </body>
