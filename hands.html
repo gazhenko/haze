@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · Come down to the pier</title>
+  <meta name="description" content="Spoken gestures in Haze. Compare Josef’s appeal, Ada’s instructions and a reply in the winter garden, with sound and captions.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=5">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 8 films</summary>
+      <div class="archive">
+        <a href="hands.html" aria-current="page"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="hands.html">Latest · The actors</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 08 <span></span> Three conversations</p>
+        <h1>Come down to the pier</h1>
+      </div>
+      <p class="dek">“Come down to the pier, man.” Josef holds out his hand to Elias. Watch what happens to it when he says “She’s waiting for you.”</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/hands-poster.jpg" aria-label="Josef reaches towards Elias. Ada gestures in the rain. Mara and Ruth cross the glasshouse to talk. Each scene plays twice, first in the earlier build, then in the new one.">
+        <source src="media/hands.mp4" type="video/mp4">
+        <track src="media/hands.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/hands.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 44.2 seconds <i>·</i> Stereo</span>
+      <a href="media/hands.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Foundry · before</button>
+      <button data-time="5.8"><time>00:05.8</time> Foundry · after</button>
+      <button data-time="11.6"><time>00:11.6</time> Station · before</button>
+      <button data-time="16.9"><time>00:16.9</time> Station · after</button>
+      <button data-time="22.2"><time>00:22.2</time> Garden · before</button>
+      <button data-time="33.2"><time>00:33.2</time> Garden · after</button>
+    </nav>
+    <div class="match" data-pairs="0,5.8 11.6,5.3 22.2,11" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">One hand at a time</h2>
+        <p>At the word “pier”, his right hand opens towards Elias. His other hand stays down by the leather apron. In the earlier take both elbows sit out from his sides.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/pier-after.jpg" alt="Josef, lit against the foundry wall, opens one palm to Elias. His other hand hangs beside his apron." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/pier-before.jpg" alt="In the earlier take Josef has his hands at his sides, his elbows lifted away from his body." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act IV <i>·</i> The casting hall</span><span><a href="media/pier-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/pier-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">Watch the hands</h2>
+      <div><h3>Josef</h3><p>He draws a hand back on “afraid”. When he reaches out, you can see his fingers uncurl. The light from the room reaches his cheek and the worn leather of his apron.</p></div>
+      <div><h3>Ada</h3><p>She gives Harold three short instructions. Look for the change of hand between “mirror” and “words”. The last instruction comes with her arms nearly still.</p></div>
+      <div><h3>Mara</h3><p>Let the last pair run past the walk. Mara has time to turn and look at Ruth before she answers. Her hands settle low at her waist as she listens.</p></div>
+    </section>
+    <p class="method">These are native Mac captures of the same lines and camera paths. The voices are unchanged. Five recorded movements supply the gestures, each timed to the original line. The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
