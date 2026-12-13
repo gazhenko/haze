@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haze · The light at No. 14</title>
-  <meta name="description" content="The quay, the post office and a lighted window in Haze. Five matched views of the village, with sound from both builds.">
+  <title>Haze · You won’t mind</title>
+  <meta name="description" content="Four close-ups of the cast of Haze in conversation. Compare the same spoken lines and the way the other person listens.">
   <meta name="theme-color" content="#101617">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="journal.css?v=6">
   <script src="journal.js?v=4" defer></script>
+  <script src="portraits.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the film</a>
@@ -20,9 +21,10 @@
   </header>
   <nav class="reels shell" aria-label="All films">
     <details>
-      <summary>All 13 films</summary>
+      <summary>All 14 films</summary>
       <div class="archive">
-        <a href="quay.html" aria-current="page"><span>13</span> Number 14</a>
+        <a href="focus.html" aria-current="page"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
         <a href="oars.html"><span>12</span> The crossing</a>
         <a href="station.html"><span>11</span> The station</a>
         <a href="glass.html"><span>10</span> Winter Garden</a>
@@ -37,43 +39,41 @@
         <a href="people.html"><span>01</span> The cast</a>
       </div>
     </details>
-    <a class="latest" href="quay.html">Latest · Number 14</a>
+    <a class="latest" href="focus.html">Latest · Close up</a>
   </nav>
   <main class="shell" id="main">
     <div class="intro">
       <div>
-        <p class="eyebrow edition">Reel 13 <span></span> The village</p>
-        <h1>The light at No. 14</h1>
+        <p class="eyebrow edition">Reel 14 <span></span> The islanders</p>
+        <h1>You won’t mind</h1>
       </div>
-      <p class="dek">The last post went out at a quarter past six. There’s still a light on in the house down the street.</p>
+      <p class="dek">Mara has come to take a cutting. She tells the tree what she can’t say to Elias.</p>
     </div>
     <figure class="screen" id="film">
-      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/quay-poster.jpg" aria-label="Before and after views along the quay, at pavement level, outside the post office, at the collection box and facing a lighted window.">
-        <source src="media/quay.mp4" type="video/mp4">
-        <track src="media/quay.vtt" kind="captions" srclang="en" label="English">
-        <a href="media/quay.mp4">Watch the comparison film</a>
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/focus-poster.jpg" aria-label="Mara at the spring, Elias in the foundry, Ada listening and Harold asking a question. Each shot plays twice.">
+        <source src="media/focus.mp4" type="video/mp4">
+        <track src="media/focus.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/focus.mp4">Watch the comparison film</a>
       </video>
       <button class="play" type="button" aria-label="Play the comparison film" hidden>
         <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
       </button>
     </figure>
     <div class="caption">
-      <span>In-game audio <i>·</i> 54 seconds <i>·</i> Stereo</span>
-      <a href="media/quay.mp4" download>Download film ↓</a>
+      <span>In-game audio <i>·</i> 38 seconds <i>·</i> Stereo</span>
+      <a href="media/focus.mp4" download>Download film ↓</a>
     </div>
     <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
-      <button data-time="0"><time>00:00</time> Quay · before</button>
-      <button data-time="5.8"><time>00:05.8</time> Quay · after</button>
-      <button data-time="11.6"><time>00:11.6</time> Rain · before</button>
-      <button data-time="16"><time>00:16</time> Rain · after</button>
-      <button data-time="20.4"><time>00:20.4</time> Post office · before</button>
-      <button data-time="25.2"><time>00:25.2</time> Post office · after</button>
-      <button data-time="30"><time>00:30</time> Collection · before</button>
-      <button data-time="34.6"><time>00:34.6</time> Collection · after</button>
-      <button data-time="39.2"><time>00:39.2</time> No. 14 · before</button>
-      <button data-time="46.6"><time>00:46.6</time> No. 14 · after</button>
+      <button data-time="0"><time>00:00</time> Mara · before</button>
+      <button data-time="6.6"><time>00:06.6</time> Mara · after</button>
+      <button data-time="13.2"><time>00:13.2</time> Elias · before</button>
+      <button data-time="16.6"><time>00:16.6</time> Elias · after</button>
+      <button data-time="20"><time>00:20</time> Ada · before</button>
+      <button data-time="24.4"><time>00:24.4</time> Ada · after</button>
+      <button data-time="28.8"><time>00:28.8</time> Harold · before</button>
+      <button data-time="33.4"><time>00:33.4</time> Harold · after</button>
     </nav>
-    <div class="match" data-pairs="0,5.8 11.6,4.4 20.4,4.8 30,4.6 39.2,7.4" hidden>
+    <div class="match" data-pairs="0,6.6 13.2,3.4 20,4.4 28.8,4.6" hidden>
       <button class="together" type="button" aria-pressed="false">Side by side</button>
       <button class="swap" type="button">Switch to after</button>
       <span>Pause and switch takes to see the same frame in each build.</span>
@@ -85,31 +85,50 @@
       <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
       <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
     </div>
+    <p class="plate-link"><a href="#portraits">Compare all fourteen models ↓</a></p>
     <section class="detail" aria-labelledby="compare">
       <div class="note">
         <p class="eyebrow">A closer look</p>
-        <h2 id="compare">Home before the rain</h2>
-        <p>Two wet boots under the bench, a pail beside the step. Watch the light on the flags by the door.</p>
+        <h2 id="compare">A cutting of the tree</h2>
+        <p>On “cutting”, watch the shadow just inside Mara’s lower lip. Then follow the short side of her parting down to the ear.</p>
         <p>Drag the divider or use the arrow keys.</p>
       </div>
       <div>
         <div class="compare">
-          <img src="media/lookout-after.jpg" alt="The shadow of a woman falls across a lit blind beside the front door. Boots are tucked under the bench." width="1600" height="900" loading="lazy">
-          <img class="prior" src="media/lookout-before.jpg" alt="The same doorway and a bare bench. Through the glass there is a view into an empty room." width="1600" height="900" loading="lazy">
+          <img src="media/cutting-after.jpg" alt="Mara is speaking. Fine auburn hair turns in around her temple and the edge of her upper teeth catches the light." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/cutting-before.jpg" alt="The same syllable. Wider gaps show above Mara’s lower lip and a darker seam runs along her temple." width="1600" height="900" loading="lazy">
           <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
           <span class="tag left">Before</span><span class="tag right">After</span>
           <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
         </div>
-        <div class="caption"><span>Act II <i>·</i> The Penhallows’ house</span><span><a href="media/lookout-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/lookout-after.jpg">After</a></span></div>
+        <div class="caption"><span>Act III <i>·</i> The spring</span><span><a href="media/cutting-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/cutting-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="portraits" id="portraits" aria-labelledby="company">
+      <div class="note">
+        <p class="eyebrow">Model studies</p>
+        <h2 id="company">The islanders</h2>
+        <p>Four views of each of the fourteen models, from the original build and the build in this film. The same camera and lighting show the changes to skin, hair and clothing. Select a picture to see it at full size.</p>
+        <form hidden>
+          <label>Character<select name="person"><option value="mara">Mara</option><option value="ruth">Ruth</option><option value="ada">Ada</option><option value="elias">Elias</option><option value="josef">Josef</option><option value="ines">Ines</option><option value="harold">Harold</option><option value="horace">Horace</option><option value="rower">The rower</option><option value="boy">The boy</option><option value="islander_f">Islander I</option><option value="islander_m">Islander II</option><option value="mara_old">Mara, later</option><option value="elias_old">Elias, later</option></select></label>
+          <label>View<select name="angle"><option value="face">Face</option><option value="dusk">Face at dusk</option><option value="coat">Three-quarter view</option><option value="profile">Profile</option></select></label>
+        </form>
+      </div>
+      <div>
+        <div class="plates">
+          <a data-plate="before" href="media/sitting/mara-face-before.jpg"><img src="media/sitting/mara-face-before.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · before"><span>Before</span></a>
+          <a data-plate="after" data-folder="focus" href="media/focus/mara-face-after.jpg"><img src="media/focus/mara-face-after.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · after"><span>After</span></a>
+        </div>
+        <div class="caption"><output aria-live="polite">Mara · Face</output><a href="#portraits" data-share hidden>Link to this view</a></div>
       </div>
     </section>
     <section class="notes" aria-labelledby="changes">
-      <h2 id="changes">Along the quay</h2>
-      <div><h3>At the kerb</h3><p>Look down the line of lamps. The light catches in the pools between stones, then breaks as raindrops strike.</p></div>
-      <div><h3>The collection</h3><p>Follow the wires to the post office. The time on the card in the red box matches the last collection in Ada’s daybook.</p></div>
-      <div><h3>At the window</h3><p>Passing by is easy. Turn to face the light and listen for the floorboards. The strings fall away on the click of a switch.</p></div>
+      <h2 id="changes">What passes between them</h2>
+      <div><h3>Mara</h3><p>The loose hair along the parting follows the curve of her forehead. When she opens her mouth, the upper teeth now show first.</p></div>
+      <div><h3>Elias</h3><p>He lifts his eyes from the mould to Josef. Both eyes turn towards one point as he looks up.</p></div>
+      <div><h3>Ada and Harold</h3><p>Listen to Harold with the camera on Ada. She can move her attention between his eyes and his mouth while her head stays almost still.</p></div>
     </section>
-    <p class="method">Five camera moves, each recorded before and after the work on the village in Mac builds of Haze. The figure behind the linen is one of the cast. Rain, lamplight and sound run live. Granite and small objects from Poly Haven. String samples from VSCO 2 Community Edition.</p>
+    <p class="method">The film pairs two Mac builds from either side of the changes to the eyes, hair and mouth. Both use the same in-game camera moves, voices and score. The model studies go back to the original build. They show all fourteen characters under the same studio lights. The skin textures use original synthetic portrait studies.</p>
   </main>
   <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
 </body>

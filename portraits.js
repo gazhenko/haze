@@ -14,7 +14,7 @@
     panel.querySelector('output').textContent = who + ' · ' + view;
     for (const link of panel.querySelectorAll('[data-plate]')) {
       const variant = link.dataset.plate;
-      const src = 'media/sitting/' + person.value + '-' + angle.value + '-' + variant + '.jpg';
+      const src = 'media/' + (link.dataset.folder || 'sitting') + '/' + person.value + '-' + angle.value + '-' + variant + '.jpg';
       const face = link.querySelector('img');
       face.alt = who + ' · ' + view + ' · ' + variant;
       face.src = link.href = src;

@@ -10,7 +10,7 @@
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="journal.css?v=6">
   <script src="journal.js?v=4" defer></script>
-  <script src="portraits.js?v=1" defer></script>
+  <script src="portraits.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the film</a>
@@ -21,8 +21,9 @@
   </header>
   <nav class="reels shell" aria-label="All films">
     <details>
-      <summary>All 13 films</summary>
+      <summary>All 14 films</summary>
       <div class="archive">
+        <a href="focus.html"><span>14</span> Close up</a>
         <a href="quay.html"><span>13</span> Number 14</a>
         <a href="oars.html"><span>12</span> The crossing</a>
         <a href="station.html"><span>11</span> The station</a>
@@ -38,7 +39,7 @@
         <a href="people.html"><span>01</span> The cast</a>
       </div>
     </details>
-    <a class="latest" href="quay.html">Latest · Number 14</a>
+    <a class="latest" href="focus.html">Latest · Close up</a>
   </nav>
   <main class="shell" id="main">
     <div class="intro">
@@ -114,7 +115,7 @@
       <div>
         <div class="plates">
           <a data-plate="before" href="media/sitting/mara-face-before.jpg"><img src="media/sitting/mara-face-before.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · before"><span>Before</span></a>
-          <a data-plate="after" href="media/sitting/mara-face-after.jpg"><img src="media/sitting/mara-face-after.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · after"><span>After</span></a>
+          <a data-plate="after" data-folder="sitting" href="media/sitting/mara-face-after.jpg"><img src="media/sitting/mara-face-after.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · after"><span>After</span></a>
         </div>
         <div class="caption"><output aria-live="polite">Mara · Face</output><a href="#portraits" data-share hidden>Link to this view</a></div>
       </div>
