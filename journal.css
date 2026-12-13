@@ -126,3 +126,4 @@ footer{font-size:.86rem;letter-spacing:.04em;color:var(--quiet);padding:1.8rem 0
 .inspection output{font:400 .8rem/1.4 ui-monospace,monospace;color:var(--pale);letter-spacing:.013em}
 .inspection .moment{margin-left:.51rem;text-underline-offset:4px}
 @media(max-width:420px){.inspection{gap:.35rem;font-size:.8rem}.inspection .moment{margin-left:.1rem}.inspection output{font-size:.71rem}}
+@media(min-width:681px){.chapters:has(button:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}}
