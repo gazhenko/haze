@@ -120,3 +120,9 @@ footer{font-size:.86rem;letter-spacing:.04em;color:var(--quiet);padding:1.8rem 0
   .swap{text-align:center}
   .match span{font-size:.83rem}
 }
+.inspection{display:flex;align-items:center;gap:.52rem;font-size:.91rem;color:var(--quiet);padding:.85rem 0 0}
+.inspection button{width:38px;height:38px;line-height:1;display:grid;place-items:center;color:var(--paper);border:1px solid var(--line);border-radius:50%;font:22px/1 system-ui}
+.inspection button:hover{color:var(--gold);border-color:currentColor}
+.inspection output{font:400 .8rem/1.4 ui-monospace,monospace;color:var(--pale);letter-spacing:.013em}
+.inspection .moment{margin-left:.51rem;text-underline-offset:4px}
+@media(max-width:420px){.inspection{gap:.35rem;font-size:.8rem}.inspection .moment{margin-left:.1rem}.inspection output{font-size:.71rem}}

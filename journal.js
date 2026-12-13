@@ -51,7 +51,7 @@ for (const compare of document.querySelectorAll('.compare')) {
 const match = document.querySelector('.match');
 if (match && !chapterList.hidden) {
   const control = match.querySelector('.swap');
-  const pairs = [[0, 6.5], [13, 7]];
+  const pairs = match.dataset.pairs.trim().split(/\s+/).map(s => s.split(',').map(Number));
   function pairedTime() {
     const t = reel.currentTime;
     const pair = pairs.find(([start, length]) => t >= start && t < start + 2 * length);
@@ -62,15 +62,76 @@ if (match && !chapterList.hidden) {
     const destination = pairedTime();
     control.disabled = destination === null;
     const label = destination === null ? 'One take in this scene'
-      : destination < reel.currentTime ? 'Hear the earlier take here' : 'Hear the new take here';
+      : destination < reel.currentTime ? 'Switch to before' : 'Switch to after';
     if (control.textContent !== label) control.textContent = label;
   }
   control.addEventListener('click', () => {
     const destination = pairedTime();
-    if (destination !== null) playFrom(destination);
+    if (destination === null) return;
+    // A paused comparison should stay paused on its matching frame.
+    start.hidden = true;
+    reel.currentTime = destination;
+    labelSwap();
   });
   reel.addEventListener('timeupdate', labelSwap);
   reel.addEventListener('seeked', labelSwap);
   match.hidden = false;
   labelSwap();
+}
+
+const inspection = document.querySelector('.inspection');
+if (inspection && !chapterList.hidden) {
+  const label = inspection.querySelector('output');
+  const moment = inspection.querySelector('.moment');
+  // The site's front page changes with each release. Keep shared links on
+  // the named page so they will still point at this film after the next one.
+  const edition = document.querySelector('.reels [aria-current="page"]').getAttribute('href');
+  const fps = Number(inspection.dataset.fps || 30);
+  function timestamp() {
+    const t = Math.max(0, reel.currentTime);
+    const ms = Math.floor(t*100);
+    const pad = s => String(s).padStart(2,'0');
+    label.textContent = pad(Math.floor(ms/6000))+':'+pad(Math.floor(ms/100)%60)+'.'+pad(ms%100);
+    moment.href = edition+'#t='+t.toFixed(4);
+  }
+  function step(dir) {
+    reel.pause();
+    start.hidden = true;
+    const last = Number.isFinite(reel.duration) ? Math.round(reel.duration*fps)-1 : Infinity;
+    const frame = Math.max(0, Math.min(last, Math.floor(reel.currentTime*fps+.00001)+dir));
+    reel.currentTime = (frame+.02)/fps;
+    timestamp();
+  }
+  inspection.querySelector('.prev-frame').addEventListener('click',()=>step(-1));
+  inspection.querySelector('.next-frame').addEventListener('click',()=>step(1));
+  function seekHash() {
+    const jump = /^#t=(\d+(?:\.\d+)?)$/.exec(location.hash);
+    if (!jump || !Number.isFinite(reel.duration)) return;
+    start.hidden = true;
+    reel.pause();
+    reel.currentTime=Math.min(Number(jump[1]),Math.max(0,reel.duration-1/fps));
+    timestamp();
+    reel.scrollIntoView({block:'center'});
+  }
+  reel.addEventListener('timeupdate',timestamp);
+  reel.addEventListener('seeked',timestamp);
+  reel.addEventListener('pause',timestamp);
+  reel.addEventListener('loadedmetadata',seekHash);
+  window.addEventListener('hashchange',seekHash);
+  moment.addEventListener('click',async event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !navigator.clipboard) return;
+    event.preventDefault();
+    timestamp();
+    const url=moment.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      moment.textContent='Link copied';
+      setTimeout(()=>{moment.textContent='Link to this moment';},1800);
+    } catch {
+      location.assign(url);
+    }
+  });
+  inspection.hidden=false;
+  timestamp();
+  seekHash();
 }

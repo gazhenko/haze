@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#101617">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="journal.css">
-  <script src="journal.js" defer></script>
+  <link rel="stylesheet" href="journal.css?v=3">
+  <script src="journal.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the film</a>
@@ -19,7 +19,8 @@
     <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
   </header>
   <nav class="reels shell" aria-label="All films"><a href="people.html" aria-current="page">01 &nbsp; The cast</a>
-    <a href="sound.html">02 &nbsp; Sound and movement</a></nav>
+    <a href="sound.html">02 &nbsp; Sound and movement</a>
+    <a href="caves.html">03 &nbsp; Sea caves</a></nav>
   <main class="shell" id="main">
     <div class="intro">
       <div>
@@ -48,6 +49,12 @@
       <button data-time="12"><time>00:12</time> The foundry</button>
       <button data-time="17.5"><time>00:17</time> Signal station</button>
     </nav>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
     <section class="detail" aria-labelledby="compare">
       <div class="note">
         <p class="eyebrow">A closer look</p>
