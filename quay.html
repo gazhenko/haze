@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · The light at No. 14</title>
+  <meta name="description" content="The quay, the post office and a lighted window in Haze. Five matched views of the village, with sound from both builds.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 13 films</summary>
+      <div class="archive">
+        <a href="quay.html" aria-current="page"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="quay.html">Latest · Number 14</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 13 <span></span> The village</p>
+        <h1>The light at No. 14</h1>
+      </div>
+      <p class="dek">The last post went out at a quarter past six. There’s still a light on in the house down the street.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/quay-poster.jpg" aria-label="Before and after views along the quay, at pavement level, outside the post office, at the collection box and facing a lighted window.">
+        <source src="media/quay.mp4" type="video/mp4">
+        <track src="media/quay.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/quay.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 54 seconds <i>·</i> Stereo</span>
+      <a href="media/quay.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Quay · before</button>
+      <button data-time="5.8"><time>00:05.8</time> Quay · after</button>
+      <button data-time="11.6"><time>00:11.6</time> Rain · before</button>
+      <button data-time="16"><time>00:16</time> Rain · after</button>
+      <button data-time="20.4"><time>00:20.4</time> Post office · before</button>
+      <button data-time="25.2"><time>00:25.2</time> Post office · after</button>
+      <button data-time="30"><time>00:30</time> Collection · before</button>
+      <button data-time="34.6"><time>00:34.6</time> Collection · after</button>
+      <button data-time="39.2"><time>00:39.2</time> No. 14 · before</button>
+      <button data-time="46.6"><time>00:46.6</time> No. 14 · after</button>
+    </nav>
+    <div class="match" data-pairs="0,5.8 11.6,4.4 20.4,4.8 30,4.6 39.2,7.4" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">Home before the rain</h2>
+        <p>Two wet boots under the bench, a pail beside the step. Watch the light on the flags by the door.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/lookout-after.jpg" alt="The shadow of a woman falls across a lit blind beside the front door. Boots are tucked under the bench." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/lookout-before.jpg" alt="The same doorway and a bare bench. Through the glass there is a view into an empty room." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act II <i>·</i> The Penhallows’ house</span><span><a href="media/lookout-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/lookout-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">Along the quay</h2>
+      <div><h3>At the kerb</h3><p>Look down the line of lamps. The light catches in the pools between stones, then breaks as raindrops strike.</p></div>
+      <div><h3>The collection</h3><p>Follow the wires to the post office. The time on the card in the red box matches the last collection in Ada’s daybook.</p></div>
+      <div><h3>At the window</h3><p>Passing by is easy. Turn to face the light and listen for the floorboards. The strings fall away on the click of a switch.</p></div>
+    </section>
+    <p class="method">Five camera moves, each recorded before and after the work on the village in Mac builds of Haze. The figure behind the linen is one of the cast. Rain, lamplight and sound run live. Granite and small objects from Poly Haven. String samples from VSCO 2 Community Edition.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
