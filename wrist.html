@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · The second hand</title>
+  <meta name="description" content="Check the watch on the quay, look down at your feet, then listen to the same watch on the mainland in Haze.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 16 films</summary>
+      <div class="archive">
+        <a href="wrist.html" aria-current="page"><span>16</span> The watch</a>
+        <a href="aboard.html"><span>15</span> In the boat</a>
+        <a href="focus.html"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="wrist.html">Latest · The watch</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 16 <span></span> On foot</p>
+        <h1>The second hand</h1>
+      </div>
+      <p class="dek">In the rain on Morrow you can hear the cuff slide back, then nothing. Listen for the difference on the beach. The final pair shows a moment from the epilogue.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/wrist-poster.jpg" aria-label="Three views before and after. A visitor raises a wristwatch, walks over the wet stones and checks the dial again on the shingle.">
+        <source src="media/wrist.mp4" type="video/mp4">
+        <track src="media/wrist.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/wrist.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 40 seconds <i>·</i> Stereo</span>
+      <a href="media/wrist.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Quay · before</button>
+      <button data-time="6.2"><time>00:06.2</time> Quay · after</button>
+      <button data-time="12.4"><time>00:12.4</time> Walk · before</button>
+      <button data-time="19.1"><time>00:19.1</time> Walk · after</button>
+      <button data-time="25.8"><time>00:25.8</time> Beach · before</button>
+      <button data-time="32.9"><time>00:32.9</time> Beach · after</button>
+    </nav>
+    <div class="match" data-pairs="0,6.2 12.4,6.7 25.8,7.1" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">The dial in the rain</h2>
+        <p>The watch is still at seven forty-two. The red hand will stay exactly where it stopped while you were rowing in.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/time-after.jpg" alt="A brass wristwatch over a dark waterproof sleeve. The left hand is held up in the rain outside a cottage." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/time-before.jpg" alt="An empty view along a wet street between a cottage window and a row of lamps on the quay." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act II <i>·</i> Near the harbour</span><span><a href="media/time-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/time-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">What to try</h2>
+      <div><h3>Raise your wrist</h3><p>On foot, hold T, the right mouse button or the right trigger. You can keep walking and looking around. Release to lower your arm.</p></div>
+      <div><h3>Look down</h3><p>Listen as you come to a stop on the stones. Each footstep comes from a shoe meeting the ground. Turning on the spot stays quiet.</p></div>
+      <div><h3>Listen closely</h3><p>The watch starts again in the morning. Its two little clicks alternate five times a second. Bring the watch up close to hear them above the birds.</p></div>
+    </section>
+    <p class="method">These are two Mac builds of Haze. Each pair follows the same camera path. The arm, dial and footfalls run in the game. The last shot repeats the wrist movement on the beach. The visitor’s hand uses a new synthetic skin study fitted to the knuckles and fingers.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
