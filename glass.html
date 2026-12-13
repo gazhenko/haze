@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · The first flower</title>
+  <meta name="description" content="Walk through the Winter Garden in two builds of Haze. Watch Mara’s tree open to a new passage for strings and bassoon, then hear Ruth speak.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 10 films</summary>
+      <div class="archive">
+        <a href="glass.html" aria-current="page"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="glass.html">Latest · Winter Garden</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 10 <span></span> Under glass</p>
+        <h1>The first flower</h1>
+      </div>
+      <p class="dek">In the back of her book, Mara left one instruction. Water them while the waltz is playing.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/glass-poster.jpg" aria-label="The aisle, a potting bench and the tree in flower. Each shot plays twice, first in the previous build and then in the revised garden.">
+        <source src="media/glass.mp4" type="video/mp4">
+        <track src="media/glass.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/glass.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 48.4 seconds <i>·</i> Stereo</span>
+      <a href="media/glass.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> The aisle · before</button>
+      <button data-time="6.3"><time>00:06.3</time> The aisle · after</button>
+      <button data-time="12.6"><time>00:12.6</time> The bench · before</button>
+      <button data-time="18"><time>00:18</time> The bench · after</button>
+      <button data-time="23.4"><time>00:23.4</time> Watering · before</button>
+      <button data-time="35.9"><time>00:35.9</time> Watering · after</button>
+    </nav>
+    <div class="match" data-pairs="0,6.3 12.6,5.4 23.4,12.5" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">The lowest branch</h2>
+        <p>The nearest flower has six outer petals. Five shorter petals lie inside. The edges curl back first, revealing the pollen in the centre.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/flowering-after.jpg" alt="An open apricot flower with fine orange stamens, surrounded by dark green leaves." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/flowering-before.jpg" alt="An almost bare tree with bright white buds and straight branches." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act V <i>·</i> Mara’s tree</span><span><a href="media/flowering-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/flowering-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">Under the glass</h2>
+      <div><h3>The aisle</h3><p>Creepers have wound their way up the iron posts. Ferns trail over the lip of the hanging pots. Small brown leaves collect at the edges of the tiled path.</p></div>
+      <div><h3>Mara’s bench</h3><p>A trowel lies beside the open book. Look for the crumbs of earth on the boards, the little paper label and the basket below.</p></div>
+      <div><h3>The music</h3><p>At 00:37, the first water reaches the beds. A viola begins a five-note phrase. As Ruth starts to speak, the cello takes over and the music drops by about 8 dB.</p></div>
+    </section>
+    <p class="method">The two Mac builds follow the same route and use the same settings on the four beds. Both soundtracks come from the game. The tree and flowers are built in 3D. Several of the smaller plants and tools use CC0 scans from Poly Haven. The score uses orchestral recordings from the VSCO 2 Community Edition.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>

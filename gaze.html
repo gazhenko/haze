@@ -8,8 +8,9 @@
   <meta name="theme-color" content="#101617">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="journal.css?v=5">
+  <link rel="stylesheet" href="journal.css?v=6">
   <script src="journal.js?v=4" defer></script>
+  <script src="portraits.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the film</a>
@@ -20,8 +21,9 @@
   </header>
   <nav class="reels shell" aria-label="All films">
     <details>
-      <summary>All 9 films</summary>
+      <summary>All 10 films</summary>
       <div class="archive">
+        <a href="glass.html"><span>10</span> Winter Garden</a>
         <a href="gaze.html" aria-current="page"><span>09</span> Close-ups</a>
         <a href="hands.html"><span>08</span> The actors</a>
         <a href="pace.html"><span>07</span> The walk</a>
@@ -33,7 +35,7 @@
         <a href="people.html"><span>01</span> The cast</a>
       </div>
     </details>
-    <a class="latest" href="gaze.html">Latest · Close-ups</a>
+    <a class="latest" href="glass.html">Latest · Winter Garden</a>
   </nav>
   <main class="shell" id="main">
     <div class="intro">
@@ -77,6 +79,7 @@
       <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
       <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
     </div>
+    <p class="plate-link"><a href="#portraits">Compare all fourteen models ↓</a></p>
     <section class="detail" aria-labelledby="compare">
       <div class="note">
         <p class="eyebrow">A closer look</p>
@@ -93,6 +96,24 @@
           <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
         </div>
         <div class="caption"><span>Act III <i>·</i> The spring</span><span><a href="media/mirrors-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/mirrors-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="portraits" id="portraits" aria-labelledby="company">
+      <div class="note">
+        <p class="eyebrow">Model studies</p>
+        <h2 id="company">The islanders</h2>
+        <p>Four views of each of the fourteen models, from the original build and the build in this film. The same camera and lighting show the changes to skin, hair and clothing. Select a picture to see it at full size.</p>
+        <form hidden>
+          <label>Character<select name="person"><option value="mara">Mara</option><option value="ruth">Ruth</option><option value="ada">Ada</option><option value="elias">Elias</option><option value="josef">Josef</option><option value="ines">Ines</option><option value="harold">Harold</option><option value="horace">Horace</option><option value="rower">The rower</option><option value="boy">The boy</option><option value="islander_f">Islander I</option><option value="islander_m">Islander II</option><option value="mara_old">Mara, later</option><option value="elias_old">Elias, later</option></select></label>
+          <label>View<select name="angle"><option value="face">Face</option><option value="dusk">Face at dusk</option><option value="coat">Three-quarter view</option><option value="profile">Profile</option></select></label>
+        </form>
+      </div>
+      <div>
+        <div class="plates">
+          <a data-plate="before" href="media/sitting/mara-face-before.jpg"><img src="media/sitting/mara-face-before.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · before"><span>Before</span></a>
+          <a data-plate="after" href="media/sitting/mara-face-after.jpg"><img src="media/sitting/mara-face-after.jpg" width="640" height="640" loading="lazy" alt="Mara · Face · after"><span>After</span></a>
+        </div>
+        <div class="caption"><output aria-live="polite">Mara · Face</output><a href="#portraits" data-share hidden>Link to this view</a></div>
       </div>
     </section>
     <section class="notes" aria-labelledby="changes">
