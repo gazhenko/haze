@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · Under your finger</title>
+  <meta name="description" content="Cross the raised passage to the water organ. A short film shows the same Haze scene before and after a new first-person performance.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 17 films</summary>
+      <div class="archive">
+        <a href="touch.html" aria-current="page"><span>17</span> The organ</a>
+        <a href="wrist.html"><span>16</span> The watch</a>
+        <a href="aboard.html"><span>15</span> In the boat</a>
+        <a href="focus.html"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="touch.html">Latest · The organ</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 17 <span></span> The Baths</p>
+        <h1>Under your finger</h1>
+      </div>
+      <p class="dek">Try a note from the passage, then walk up to the pipes. Watch how the tall windows slide across the glass as you move.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/touch-poster.jpg" aria-label="Two pairs of shots. The visitor approaches four brass pipes and presses the glowing key marked REED. The second pair shows the same action from the side.">
+        <source src="media/touch.mp4" type="video/mp4">
+        <track src="media/touch.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/touch.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 17.8 seconds <i>·</i> Stereo</span>
+      <a href="media/touch.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Approach · before</button>
+      <button data-time="5.1"><time>00:05.1</time> Approach · after</button>
+      <button data-time="10.2"><time>00:10.2</time> Glass · before</button>
+      <button data-time="14"><time>00:14</time> Glass · after</button>
+    </nav>
+    <div class="match" data-pairs="0,5.1 10.2,3.8" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">The return spring</h2>
+        <p>The glass travels just over three centimetres into the pipe. Follow the fingertip as it lets the spring push back.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/warm-after.jpg" alt="A hand in a dark coat presses a warm opal key between two brass collars. The hall windows are reflected in the glass of the next key." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/warm-before.jpg" alt="A glowing key on a copper pipe with no hand in view." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act I <i>·</i> The water organ</span><span><a href="media/warm-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/warm-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">At the instrument</h2>
+      <div><h3>From the passage</h3><p>Once the water runs, you can play from a few steps back. All four names and the little lights below them stay in view.</p></div>
+      <div><h3>At the keys</h3><p>Walk up to one key and look at it. Your hand comes up. Play a note with the usual action button, then look away to lower your arm.</p></div>
+      <div><h3>In the glass</h3><p>The fingertip casts a small shadow and picks up the warm colour of the lamp behind the glass.</p></div>
+    </section>
+    <p class="method">Recorded in two Mac builds on the same paths with the same inputs. Both use the water organ. The new movement runs on the traveller’s walking skeleton. The reach uses the surface of the fingertip to find the glass.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
