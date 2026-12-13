@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · Seven forty-two</title>
+  <meta name="description" content="Rowing into Morrow in Haze. Four first-person shots before and after the change to the visitor’s hands, coat, oars and watch.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 15 films</summary>
+      <div class="archive">
+        <a href="aboard.html" aria-current="page"><span>15</span> In the boat</a>
+        <a href="focus.html"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="aboard.html">Latest · In the boat</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 15 <span></span> The crossing</p>
+        <h1>Seven forty-two</h1>
+      </div>
+      <p class="dek">Halfway to the cove, the watch on your left wrist stops. The boat keeps going.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/aboard-poster.jpg" aria-label="Each view plays twice. Looking down at the seat, pushing off, the left hand on the oar and the watch stopping in the haze.">
+        <source src="media/aboard.mp4" type="video/mp4">
+        <track src="media/aboard.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/aboard.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 48.8 seconds <i>·</i> Stereo</span>
+      <a href="media/aboard.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> At rest · before</button>
+      <button data-time="5.4"><time>00:05.4</time> At rest · after</button>
+      <button data-time="10.8"><time>00:10.8</time> Push off · before</button>
+      <button data-time="17.4"><time>00:17.4</time> Push off · after</button>
+      <button data-time="24"><time>00:24</time> Port oar · before</button>
+      <button data-time="29.4"><time>00:29.4</time> Port oar · after</button>
+      <button data-time="34.8"><time>00:34.8</time> Watch · before</button>
+      <button data-time="41.8"><time>00:41.8</time> Watch · after</button>
+    </nav>
+    <div class="match" data-pairs="0,5.4 10.8,6.6 24,5.4 34.8,7" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">Room for both hands</h2>
+        <p>Follow the handles in towards the middle of the hull. In the first boat they pass straight through each other.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/thwart-after.jpg" alt="Hands rest on the two wooden grips beside the visitor’s knees. Both boots are braced against the boards." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/thwart-before.jpg" alt="Two long oars cross in an empty seat under the light of the bow lamp." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Prologue <i>·</i> Before the landing</span><span><a href="media/thwart-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/thwart-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">On the way in</h2>
+      <div><h3>The grip</h3><p>Both oarlocks have moved. The thumbs curl under the wood and the fingers hold on as the blades turn flat above the sea.</p></div>
+      <div><h3>The seat</h3><p>Try half speed as the hands go forward. The shoulders come over the knees. The feet stay planted and the rise of the boat carries the whole body.</p></div>
+      <div><h3>The watch</h3><p>Listen at 44 seconds. The strings come in as the red hand stops. That cue was in the previous build too. This time there’s a watch on your wrist.</p></div>
+    </section>
+    <p class="method">Two Mac builds running the same sequence of looks and rowing commands. The weather and the boat keep moving between shots, so the waves, the strokes and the instant the music comes in vary a little. Both recordings use the game’s own sound.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
