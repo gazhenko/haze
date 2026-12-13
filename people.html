@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · The people of Morrow</title>
+  <meta name="description" content="Watch the cast of Haze in matched footage from two builds of the game. Compare a walk through the winter garden, a quiet moment by the spring, and two conversations.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css">
+  <script src="journal.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films"><a href="people.html" aria-current="page">01 &nbsp; The cast</a>
+    <a href="sound.html">02 &nbsp; Sound and movement</a></nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 01 <span></span> Character animation</p>
+        <h1>The people of Morrow</h1>
+      </div>
+      <p class="dek">Watch the turn at the end of the garden walk, then look at Josef’s eyes when he speaks. Both takes use the same camera moves and dialogue.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/people-poster.jpg" aria-label="Haze character comparison, earlier build on the left and revised build on the right">
+        <source src="media/people.mp4" type="video/mp4">
+        <track src="media/people.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/people.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game footage <i>·</i> High preset <i>·</i> 30 fps capture</span>
+      <a href="media/people.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> The spring</button>
+      <button data-time="5.5"><time>00:05</time> Winter garden</button>
+      <button data-time="12"><time>00:12</time> The foundry</button>
+      <button data-time="17.5"><time>00:17</time> Signal station</button>
+    </nav>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">A face in the rain</h2>
+        <p>In the earlier build, the light on each figure washed out the eyes and the folds in the clothes. A thin line of cool light now catches the silhouette. Skin, hair and fabric each pick up light differently.</p>
+        <p>Drag the divider or use the arrow keys to compare the same moment.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/station-after.jpg" alt="Ada faces Harold at the signal station. Her eyes, striped blouse and hat are visible in the rain." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/station-before.jpg" alt="The earlier luminous figure of Ada against the same hillside." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act VI <i>·</i> The signal station</span><span><a href="media/station-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/station-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">In this build</h2>
+      <div><h3>Eyes and expressions</h3><p>All fourteen models have new eyes, eyelids and facial expressions. The characters glance between one another’s eyes and mouths, and form the next sound just before you hear it.</p></div>
+      <div><h3>Weight and timing</h3><p>The walkers slow down and shift their weight as they turn. I’m still refining how their feet meet the tiles and how the shoulders follow a step.</p></div>
+      <div><h3>Materials and grain</h3><p>Soft shadows sit under collars and in the folds of a coat. A fine grain is on in every graphics preset. You can switch it off in Graphics.</p></div>
+    </section>
+    <p class="method">Both takes were recorded in the native Mac player at fixed time steps. The soundtrack is the revised build’s live mix. The comparison shows development footage and does not measure real-time performance.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>

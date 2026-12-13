@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · When the watch stops</title>
+  <meta name="description" content="Listen to the same scenes in two builds of Haze, then cross the bay and play the new water organ. Footage and audio captured in the game.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css">
+  <script src="journal.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films"><a href="people.html">01 &nbsp; The cast</a>
+    <a href="sound.html" aria-current="page">02 &nbsp; Sound and movement</a></nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 02 <span></span> Sound and movement</p>
+        <h1>When the watch stops</h1>
+      </div>
+      <p class="dek">Listen for the strings as Ruth finishes speaking. Below the cliffs, the same instruments start to sound like something breathing in the dark.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/sound-poster.jpg" aria-label="Haze footage with sound. Two scenes play before and after, followed by the crossing and a demonstration of the new water organ.">
+        <source src="media/sound.mp4" type="video/mp4">
+        <track src="media/sound.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/sound.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 47 seconds <i>·</i> Stereo</span>
+      <a href="media/sound.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Winter garden</button>
+      <button data-time="13"><time>00:13</time> Sea caves</button>
+      <button data-time="27"><time>00:27</time> The crossing</button>
+      <button data-time="36.5"><time>00:36</time> Water organ</button>
+    </nav>
+    <div class="match" hidden>
+      <button class="swap" type="button">Hear the same moment after the changes</button>
+      <span>Switch takes without losing your place in the garden or the caves.</span>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">A walk under glass</h2>
+        <p>Mara wears a loose scarf and a green cardigan. Ruth is still in her white work blouse. As they walk across the tiles, the light under each shoe changes with the roll from heel to toe.</p>
+        <p>Drag the divider or use the arrow keys. Look at the weight on Mara’s front foot and the shadows in the folds of her skirt.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/garden-after.jpg" alt="Mara and Ruth cross the tiled glasshouse in different clothes, with their faces visible." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/garden-before.jpg" alt="The same moment in the earlier build. Both figures glow against the grey garden." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act V <i>·</i> The winter garden</span><span><a href="media/garden-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/garden-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">What to listen for</h2>
+      <div><h3>In the caves</h3><p>Low strings enter when you go underground. A tremolo builds as you move further in. Find the chart and both groups fall quiet.</p></div>
+      <div><h3>At 7.42</h3><p>The watch stops a little over two seconds into the boat shot. The bassoon and strings enter as the boat passes that point in the fog, even if you take your time rowing.</p></div>
+      <div><h3>Five lights</h3><p>The first key is wrong. Listen for escaping air. On the next attempt each note lights a small lens, and the house answers when all five are lit. The last shot gives away the sequence.</p></div>
+    </section>
+    <p class="method">Both garden takes and both cave takes use the same camera paths. Each plays its own sound captured from the Mac game at 30 frames per second, with short fades at the cuts. The boat and organ show the current build. The score uses <a href="https://github.com/sgossner/VSCO-2-CE">Versilian Studios Chamber Orchestra samples</a>. The new fabrics come from <a href="https://polyhaven.com/license">Poly Haven</a>.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>

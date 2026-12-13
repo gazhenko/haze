@@ -47,3 +47,30 @@ for (const compare of document.querySelectorAll('.compare')) {
   slider.addEventListener('input', refresh);
   refresh();
 }
+
+const match = document.querySelector('.match');
+if (match && !chapterList.hidden) {
+  const control = match.querySelector('.swap');
+  const pairs = [[0, 6.5], [13, 7]];
+  function pairedTime() {
+    const t = reel.currentTime;
+    const pair = pairs.find(([start, length]) => t >= start && t < start + 2 * length);
+    if (!pair) return null;
+    return t < pair[0] + pair[1] ? t + pair[1] : t - pair[1];
+  }
+  function labelSwap() {
+    const destination = pairedTime();
+    control.disabled = destination === null;
+    const label = destination === null ? 'One take in this scene'
+      : destination < reel.currentTime ? 'Hear the earlier take here' : 'Hear the new take here';
+    if (control.textContent !== label) control.textContent = label;
+  }
+  control.addEventListener('click', () => {
+    const destination = pairedTime();
+    if (destination !== null) playFrom(destination);
+  });
+  reel.addEventListener('timeupdate', labelSwap);
+  reel.addEventListener('seeked', labelSwap);
+  match.hidden = false;
+  labelSwap();
+}
