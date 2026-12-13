@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · The letter</title>
+  <meta name="description" content="An ending scene from Haze, in two builds. A letter passes between two people on a bench. This page contains spoilers.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=4">
+  <script src="journal.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films"><a href="people.html">01 &nbsp; The cast</a>
+    <a href="sound.html">02 &nbsp; Sound and movement</a>
+    <a href="caves.html">03 &nbsp; Sea caves</a>
+    <a href="voices.html">04 &nbsp; Faces in motion</a>
+    <a href="letter.html" aria-current="page">05 &nbsp; Late scene · spoilers</a></nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 05 <span></span> Ending spoilers</p>
+        <h1>The letter</h1>
+      </div>
+      <p class="dek">This film shows the ending. There’s no dialogue. Follow her eyes from his face to the letter, and watch which hand lets go first.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/letter-poster.jpg" aria-label="A scene from the ending, played twice. Two people sit under a tree as one passes a sealed letter to the other.">
+        <source src="media/letter.mp4" type="video/mp4">
+        <track src="media/letter.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/letter.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 37 seconds <i>·</i> Stereo</span>
+      <a href="media/letter.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Before</button>
+      <button data-time="10.8"><time>00:10.8</time> First exchange</button>
+      <button data-time="18.5"><time>00:18.5</time> After</button>
+      <button data-time="29.3"><time>00:29.3</time> New exchange</button>
+    </nav>
+    <div class="match" data-pairs="0,18.5" hidden>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">One hand at a time</h2>
+        <p>His thumb lifts just after hers comes down. A moment later his hand slides out towards his knee. She turns the letter towards herself as she sits back.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/bench-after.jpg" alt="Both palms under the green seal, with the first thumb starting to lift away from the envelope." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/bench-before.jpg" alt="The original handoff, with fingers reaching across the face of the envelope." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act IX <i>·</i> On the hill</span><span><a href="media/bench-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/bench-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">In the silence</h2>
+      <div><h3>Before they move</h3><p>He looks across at her before he holds out the envelope. She catches his eye, hesitates, then leans in.</p></div>
+      <div><h3>As she takes it</h3><p>The clarinet and cello phrase first heard with the letters returns when her thumb closes. It follows the movement of her hand.</p></div>
+      <div><h3>Behind the bench</h3><p>Look beyond the fence. The old hills were dotted with round shapes. The new hedgerows use views of the same trees that grow beside the island roads.</p></div>
+    </section>
+    <p class="method">Both recordings begin at the same bench and use the same action. The game directs the camera during the exchange. This cut keeps each build’s own framing, timing and sound. To compare the hands, pause and choose “Switch to after”.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
