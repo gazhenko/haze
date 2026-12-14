@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · A hand on the mirror</title>
+  <meta name="description" content="Each of the three mirrors turns on a bronze wheel under its glass. A short film shows the same turns before and after the visitor’s hand takes the rim, and before and after a lit mirror throws light on its own stand.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 23 films</summary>
+      <div class="archive">
+        <a href="shaft.html" aria-current="page"><span>23</span> The mirror wheels</a>
+        <a href="comb.html"><span>22</span> Hairlines</a>
+        <a href="light.html"><span>21</span> The mirrors</a>
+        <a href="strings.html"><span>20</span> The strings</a>
+        <a href="hair.html"><span>19</span> Hair and eyes</a>
+        <a href="wheels.html"><span>18</span> The wheels</a>
+        <a href="touch.html"><span>17</span> The organ</a>
+        <a href="wrist.html"><span>16</span> The watch</a>
+        <a href="aboard.html"><span>15</span> In the boat</a>
+        <a href="focus.html"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="shaft.html">Latest · The mirror wheels</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 23 <span></span> The Baths</p>
+        <h1>A hand on the mirror</h1>
+      </div>
+      <p class="dek">The wheel under each mirror used to spin a quarter turn by itself, in a dark corner. Now your hand comes down on the rim and turns it an eighth with the glass, and a mirror the light has reached lights its own stand.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/shaft-poster.jpg" aria-label="Four pairs of shots through the visitor’s eyes, looking down at a bronze handwheel that lies flat under a round mirror. In each earlier take the corner is dark and the wheel spins a quarter turn by itself. In each later take the mirror glows, the stone floor and the wheel are lit warm, and a right hand in a dark sleeve comes down on the near rim, closes on it and turns it an eighth of the way round with the glass. The third pair looks higher, at the glass swinging as the wheel turns. In the last pair the hand opens, goes back along the rim and turns it a second time.">
+        <source src="media/shaft.mp4" type="video/mp4">
+        <track src="media/shaft.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/shaft.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 37.2 seconds <i>·</i> Stereo</span>
+      <a href="media/shaft.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Towards you · before</button>
+      <button data-time="4.2"><time>00:04.2</time> Towards you · after</button>
+      <button data-time="8.4"><time>00:08.4</time> And back · before</button>
+      <button data-time="12.6"><time>00:12.6</time> And back · after</button>
+      <button data-time="16.8"><time>00:16.8</time> The glass above · before</button>
+      <button data-time="21.4"><time>00:21.4</time> The glass above · after</button>
+      <button data-time="26"><time>00:26</time> Two turns · before</button>
+      <button data-time="31.6"><time>00:31.6</time> Two turns · after</button>
+    </nav>
+    <div class="match" data-pairs="0,4.2 8.4,4.2 16.8,4.6 26,5.6" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">On the rim</h2>
+        <p>The wheel lies flat at the hip, so the hand comes down on top of it. The palm sits on the rim, the fingers close inside it between two spokes and the thumb goes under the outer edge.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/shaft-after.jpg" alt="Looking down at a bronze handwheel lying flat on a column under a round mirror. Warm light falls on the wheel and the stone floor. A right hand in a dark sleeve grips the near side of the rim, part of the way through a turn." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/shaft-before.jpg" alt="The same wheel from the same place in a dark corner, with no hand in view." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act I <i>·</i> The last of the sun</span><span><a href="media/shaft-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/shaft-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">At the mirrors</h2>
+      <div><h3>The reach</h3><p>Stand close to a mirror and use it. The hand rises on your side of the wheel, passes over the rim and comes down on it. Your shoulders turn a little towards the wheel and you lean in. It takes the stretch of rim between two spokes that your arm can follow through the turn. From further off the wheel still turns without a hand.</p></div>
+      <div><h3>One shaft</h3><p>The wheel used to go a quarter of the way round while the glass above it went an eighth. They now turn together, as they would on one shaft. The glass waits for the fingers to close before it moves, and the sound of the gear starts with it. Ask again and the hand goes back along the rim for a new hold.</p></div>
+      <div><h3>Light off the glass</h3><p>A mirror the light has reached now throws a little of it on its own stand, on the wheel and on your hand. The other two stay dark until the light gets to them. Before, all three corners were dark whether a mirror was lit or not.</p></div>
+    </section>
+    <p class="method">Recorded in two Mac builds from the same place with the same inputs, at the southwest mirror, which the light reaches first. The song that lights the lamp is played before the first shot, out of sight. In the filmed holds the fingers rest a third of a millimetre into the bronze and no point of skin slides more than an eighth of a millimetre along it. The thumb stops six millimetres short of the rim. Still open: facing the wheel at arm’s length, a hold was found for 21 of 24 turns tried, and for fewer when the wheel is off to your left. Otherwise it turns without a hand. About one hold in five ends before the last quarter of the turn and the wheel finishes alone. Looking steeply down, your own shoulder leans into the bottom of the picture.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
