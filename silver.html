@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · In the glass</title>
+  <meta name="description" content="The three signal mirrors in the Baths were dark discs. A short film shows the same walk and the same turns before and after they became mirrors, and the first time one of them shows someone standing behind you.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 24 films</summary>
+      <div class="archive">
+        <a href="silver.html" aria-current="page"><span>24</span> In the glass</a>
+        <a href="shaft.html"><span>23</span> The mirror wheels</a>
+        <a href="comb.html"><span>22</span> Hairlines</a>
+        <a href="light.html"><span>21</span> The mirrors</a>
+        <a href="strings.html"><span>20</span> The strings</a>
+        <a href="hair.html"><span>19</span> Hair and eyes</a>
+        <a href="wheels.html"><span>18</span> The wheels</a>
+        <a href="touch.html"><span>17</span> The organ</a>
+        <a href="wrist.html"><span>16</span> The watch</a>
+        <a href="aboard.html"><span>15</span> In the boat</a>
+        <a href="focus.html"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="silver.html">Latest · In the glass</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 24 <span></span> The Baths</p>
+        <h1>In the glass</h1>
+      </div>
+      <p class="dek">The three signal mirrors were brown discs that showed nothing. They now show the hall, and you standing in it. Once in the evening, a mirror you turn by hand stops on a woman standing behind you.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/silver-poster.jpg" aria-label="Three pairs of shots through the visitor’s eyes at a round mirror on a brass stand, then two shots with no earlier take. In each earlier take the glass is a dark disc with a patch of lamplight on it. In the later takes it is a mirror: a man in a pale hat and shirt walks up to his own reflection, and the hall slides across the glass as he passes it. In the third pair a wheel swings the glass round to face him, and a woman in a green cardigan and red scarf is standing at his shoulder, looking at him. In the next shot he turns round to an empty corner, then back to a glass that shows only him. In the last shot he keeps looking, and she lowers her eyes, turns and walks out of the glass.">
+        <source src="media/silver.mp4" type="video/mp4">
+        <track src="media/silver.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/silver.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 49.6 seconds <i>·</i> Stereo</span>
+      <a href="media/silver.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> Walk up to it · before</button>
+      <button data-time="6"><time>00:06</time> Walk up to it · after</button>
+      <button data-time="12"><time>00:12</time> Passing it · before</button>
+      <button data-time="17"><time>00:17</time> Passing it · after</button>
+      <button data-time="22"><time>00:22</time> The third turn · before</button>
+      <button data-time="26.4"><time>00:26.4</time> The third turn · after</button>
+      <button data-time="30.8"><time>00:30.8</time> Look behind you · new</button>
+      <button data-time="39.2"><time>00:39.2</time> Or keep looking · new</button>
+    </nav>
+    <div class="match" data-pairs="0,6 12,5 22,4.4" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">The third turn</h2>
+        <p>The wheel is turned three times from the same place in both takes. On the third turn the glass stops square to you. It was a brown disc with a patch of lamplight on it. Now it holds your own face, the window behind you, and a woman at your shoulder.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/silver-after.jpg" alt="A round mirror in a brass yoke fills the view. In it a man in a pale hat and a tan shirt looks out, with a tall window and a stone pier behind him. A woman with short fair hair, a green cardigan and a red scarf stands just behind his left shoulder, looking at him." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/silver-before.jpg" alt="The same mirror from the same place as a dark brown disc with a soft patch of lamplight in the middle. Nothing is reflected in it." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act I <i>·</i> The last of the sun</span><span><a href="media/silver-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/silver-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">In the mirrors</h2>
+      <div><h3>A reflection</h3><p>Each mirror shows the hall from where you stand: the columns, the pool, the lamps, and you. Your reflection walks up as you do, turns its head when you look up or down, and meets your eyes. The brass yoke now turns with the glass. It used to stand still while the glass swung through it. The patch of lamplight on a lit mirror is faint now that the glass shows the lamp itself, and it goes out while you stand in the beam.</p></div>
+      <div><h3>Someone behind you</h3><p>After the organ has sung and before the light reaches the seal, turn a mirror by hand a second time or later. If it stops square to you while you stand close to it, Mara is standing in the walk behind you, looking at you in the glass. This happens once in a game. She is in the glass and nowhere in the hall.</p></div>
+      <div><h3>The strings</h3><p>When your eyes find her a new cue comes in over the hall’s music: two violins a semitone apart over low strings. Turn round and the walk is empty and the strings break off. Look back and the glass shows only you. If you keep looking instead, after a few seconds she lowers her eyes, turns and walks out of the glass.</p></div>
+    </section>
+    <p class="method">Recorded in one Mac build from the same places with the same inputs. The earlier takes run that build with the mirrors switched back to the old discs. The song that lights the lamp is played before the first shot, out of sight. The wheel is turned three times and she comes on the third, as she would in play. On an M1 Pro at 1440 by 900, a mirror in view two metres away adds 2.6 ms to a 31.6 ms frame. Views with no mirror within nine metres measured the same as before to within a millisecond. When the cue comes in, the sound below 320 Hz rises 6 to 12 dB over the seconds before it. On turning round it falls 6 to 10 dB below the cue. Still open: your own face was never meant to be seen. Close up, strands of hair lie across the forehead like scratches and the eyes are dark under the hat. She has been filmed at the southwest mirror only, from two places. The other two mirrors use the same search for a place to stand and have not been filmed. The game’s walked checks do not turn a mirror with a visitor’s body, so they do not cover her.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>
