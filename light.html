@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haze · Three mirrors</title>
+  <meta name="description" content="The mirrors in the Baths now swing round to their settings, and the light sweeps the hall with them. Each mirror the light reaches adds a violin to the score. A short film plays the same turns before and after.">
+  <meta name="theme-color" content="#101617">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="journal.css?v=6">
+  <script src="journal.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the film</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Haze home"><img src="mark.svg" alt="" width="37" height="37">HAZE</a>
+    <div class="eyebrow">Development journal</div>
+    <a class="repo" href="https://github.com/gazhenko/haze">Game on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="reels shell" aria-label="All films">
+    <details>
+      <summary>All 21 films</summary>
+      <div class="archive">
+        <a href="light.html" aria-current="page"><span>21</span> The mirrors</a>
+        <a href="strings.html"><span>20</span> The strings</a>
+        <a href="hair.html"><span>19</span> Hair and eyes</a>
+        <a href="wheels.html"><span>18</span> The wheels</a>
+        <a href="touch.html"><span>17</span> The organ</a>
+        <a href="wrist.html"><span>16</span> The watch</a>
+        <a href="aboard.html"><span>15</span> In the boat</a>
+        <a href="focus.html"><span>14</span> Close up</a>
+        <a href="quay.html"><span>13</span> Number 14</a>
+        <a href="oars.html"><span>12</span> The crossing</a>
+        <a href="station.html"><span>11</span> The station</a>
+        <a href="glass.html"><span>10</span> Winter Garden</a>
+        <a href="gaze.html"><span>09</span> Close-ups</a>
+        <a href="hands.html"><span>08</span> The actors</a>
+        <a href="pace.html"><span>07</span> The walk</a>
+        <a href="rooms.html"><span>06</span> Rooms</a>
+        <a href="letter.html"><span>05</span> Late scene · spoilers</a>
+        <a href="voices.html"><span>04</span> Faces in motion</a>
+        <a href="caves.html"><span>03</span> Sea caves</a>
+        <a href="sound.html"><span>02</span> Sound and movement</a>
+        <a href="people.html"><span>01</span> The cast</a>
+      </div>
+    </details>
+    <a class="latest" href="light.html">Latest · The mirrors</a>
+  </nav>
+  <main class="shell" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow edition">Reel 21 <span></span> The Baths</p>
+        <h1>Three mirrors</h1>
+      </div>
+      <p class="dek">A turned mirror used to jump to its new angle, and the light with it. Now the glass swings round and the light sweeps the hall. Each mirror it lands on adds a violin.</p>
+    </div>
+    <figure class="screen" id="film">
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/light-poster.jpg" aria-label="Three pairs of shots in a dark bathhouse hall. Each is at a round mirror on a brass stand with a shaft of warm light falling on it. In the earlier takes the mirror jumps to its new angle and the light jumps with it, and there is only the mechanism and the rain to hear. In the later takes the mirror swings round, the light sweeps across to the next mirror, and a violin joins for each mirror it reaches. In the last pair the light reaches a glass seal on a stand in a doorway. The seal glows amber and bronze doors open on a garden behind it.">
+        <source src="media/light.mp4" type="video/mp4">
+        <track src="media/light.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/light.mp4">Watch the comparison film</a>
+      </video>
+      <button class="play" type="button" aria-label="Play the comparison film" hidden>
+        <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
+      </button>
+    </figure>
+    <div class="caption">
+      <span>In-game audio <i>·</i> 59.2 seconds <i>·</i> Stereo</span>
+      <a href="media/light.mp4" download>Download film ↓</a>
+    </div>
+    <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
+      <button data-time="0"><time>00:00</time> First mirror · before</button>
+      <button data-time="11.4"><time>00:11.4</time> First mirror · after</button>
+      <button data-time="22.8"><time>00:22.8</time> Second mirror · before</button>
+      <button data-time="30.4"><time>00:30.4</time> Second mirror · after</button>
+      <button data-time="38"><time>00:38</time> The seal · before</button>
+      <button data-time="48.6"><time>00:48.6</time> The seal · after</button>
+    </nav>
+    <div class="match" data-pairs="0,11.4 22.8,7.6 38,10.6" hidden>
+      <button class="together" type="button" aria-pressed="false">Side by side</button>
+      <button class="swap" type="button">Switch to after</button>
+      <span>Pause and switch takes to see the same frame in each build.</span>
+    </div>
+    <div class="inspection" hidden>
+      <button class="prev-frame" type="button" aria-label="Previous frame">‹</button>
+      <output aria-label="Time in the film" aria-live="off">00:00.00</output>
+      <button class="next-frame" type="button" aria-label="Next frame">›</button>
+      <button class="half" type="button" aria-pressed="false" aria-label="Half speed">½×</button>
+      <a class="moment" href="#film" title="Link to this moment">Link to this moment</a>
+    </div>
+    <section class="detail" aria-labelledby="compare">
+      <div class="note">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="compare">Part of the way round</h2>
+        <p>Both frames come a third of a second after the mirror’s wheel is used. In the earlier one the glass already stands at its new angle. In the later one it is half-way there, and the light has not yet reached the far mirror.</p>
+        <p>Drag the divider or use the arrow keys.</p>
+      </div>
+      <div>
+        <div class="compare">
+          <img src="media/light-after.jpg" alt="A round mirror on a brass stand at the end of a long pool, turned part of the way between two settings. A shaft of warm light comes across the hall onto its glass." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/light-before.jpg" alt="The same mirror at the same moment, already standing square at its new setting." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="caption"><span>Act I <i>·</i> The last of the sun</span><span><a href="media/light-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/light-after.jpg">After</a></span></div>
+      </div>
+    </section>
+    <section class="notes" aria-labelledby="changes">
+      <h2 id="changes">In the hall</h2>
+      <div><h3>The swing</h3><p>A mirror takes two thirds of a second to reach its next setting, and its hand wheel makes a quarter turn with it. The light is traced from the glass as it stands in each frame, so it crosses the walls and the pool on its way.</p></div>
+      <div><h3>The violins</h3><p>Each mirror has a note. The first two sound F and the C above it. The third puts the A between them. A part plays only while the light is falling on its mirror, so a wrong turn takes it away again.</p></div>
+      <div><h3>The seal</h3><p>The doors used to open on the frame a mirror was turned. They now wait for the light to come to rest on the seal. The three violins fade as a piano and harp answer in the same key.</p></div>
+    </section>
+    <p class="method">Recorded in two Mac builds on the same paths with the same inputs. The song that lights the lamp is played before the first shot, out of sight. The three loops are sampled violins, bowed and tremolo. They play only after a mirror has been turned, and fade half a minute after the last turn. The film shows no hand on the mirror’s wheel, and in play there is none yet.</p>
+  </main>
+  <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
+</body>
+</html>

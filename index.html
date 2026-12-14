@@ -3,30 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haze · Three strings</title>
-  <meta name="description" content="Three pressure wheels in the Baths now tune three strings in the score. A short film plays the same turns before and after, with the sound of each.">
+  <title>Haze · Three mirrors</title>
+  <meta name="description" content="The mirrors in the Baths now swing round to their settings, and the light sweeps the hall with them. Each mirror the light reaches adds a violin to the score. A short film plays the same turns before and after.">
   <meta name="theme-color" content="#101617">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="type/CormorantGaramond.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="journal.css?v=6">
-  <style>
-    .chart{position:relative;background:#101415;box-shadow:inset 0 0 0 1px #efe4cd1a;padding:14px 10px 6px}
-    .chart svg{display:block;width:100%;height:auto;overflow:visible}
-    .chart .grid{stroke:var(--line);stroke-width:1}
-    .chart .true{stroke:var(--quiet);stroke-width:1}
-    .chart .tick,.chart .axis{fill:var(--quiet);font:14px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-    .chart .name{fill:var(--paper);font:600 14px/1 system-ui,sans-serif;letter-spacing:.05em}
-    .chart .string{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-    .chart .cross{stroke:var(--quiet);stroke-width:1}
-    .chart .tip{position:absolute;top:10px;pointer-events:none;background:#1a2223;color:var(--paper);border:1px solid var(--line);padding:8px 10px;font:13px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
-    .chart .tip b{font-weight:600;color:var(--quiet);display:block}
-    .chart .tip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
-    .readings{margin-top:10px;color:var(--quiet);font-size:.91rem}
-    .readings summary{cursor:pointer;padding:6px 0}
-    .readings table{border-collapse:collapse;margin:8px 0 4px;font-variant-numeric:tabular-nums}
-    .readings th,.readings td{padding:4px 18px 4px 0;text-align:right;font-weight:400;border-bottom:1px solid var(--line)}
-    .readings thead th{color:var(--pale)}
-  </style>
   <script src="journal.js?v=4" defer></script>
 </head>
 <body>
@@ -38,9 +20,10 @@
   </header>
   <nav class="reels shell" aria-label="All films">
     <details>
-      <summary>All 20 films</summary>
+      <summary>All 21 films</summary>
       <div class="archive">
-        <a href="strings.html" aria-current="page"><span>20</span> The strings</a>
+        <a href="light.html" aria-current="page"><span>21</span> The mirrors</a>
+        <a href="strings.html"><span>20</span> The strings</a>
         <a href="hair.html"><span>19</span> Hair and eyes</a>
         <a href="wheels.html"><span>18</span> The wheels</a>
         <a href="touch.html"><span>17</span> The organ</a>
@@ -62,37 +45,39 @@
         <a href="people.html"><span>01</span> The cast</a>
       </div>
     </details>
-    <a class="latest" href="strings.html">Latest · The strings</a>
+    <a class="latest" href="light.html">Latest · The mirrors</a>
   </nav>
   <main class="shell" id="main">
     <div class="intro">
       <div>
-        <p class="eyebrow edition">Reel 20 <span></span> The Baths</p>
-        <h1>Three strings</h1>
+        <p class="eyebrow edition">Reel 21 <span></span> The Baths</p>
+        <h1>Three mirrors</h1>
       </div>
-      <p class="dek">Take a wheel and three low strings come in, out of tune. Each wheel pulls one of them true. With all three at their marks the chord is clean, and the stilled water answers it.</p>
+      <p class="dek">A turned mirror used to jump to its new angle, and the light with it. Now the glass swings round and the light sweeps the hall. Each mirror it lands on adds a violin.</p>
     </div>
     <figure class="screen" id="film">
-      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/strings-poster.jpg" aria-label="Two pairs of shots at a copper wall with three bronze handwheels. In the earlier takes a hand turns the wheels and presses a brass button with only the valves and the rain to hear. In the later takes three strings sound with the wheels, come into tune as each reaches its mark, and give way to a harp when the button is pressed.">
-        <source src="media/strings.mp4" type="video/mp4">
-        <track src="media/strings.vtt" kind="captions" srclang="en" label="English">
-        <a href="media/strings.mp4">Watch the comparison film</a>
+      <video id="reel" width="1600" height="900" controls playsinline preload="metadata" poster="media/light-poster.jpg" aria-label="Three pairs of shots in a dark bathhouse hall. Each is at a round mirror on a brass stand with a shaft of warm light falling on it. In the earlier takes the mirror jumps to its new angle and the light jumps with it, and there is only the mechanism and the rain to hear. In the later takes the mirror swings round, the light sweeps across to the next mirror, and a violin joins for each mirror it reaches. In the last pair the light reaches a glass seal on a stand in a doorway. The seal glows amber and bronze doors open on a garden behind it.">
+        <source src="media/light.mp4" type="video/mp4">
+        <track src="media/light.vtt" kind="captions" srclang="en" label="English">
+        <a href="media/light.mp4">Watch the comparison film</a>
       </video>
       <button class="play" type="button" aria-label="Play the comparison film" hidden>
         <svg width="23" height="25" viewBox="0 0 23 25" aria-hidden="true"><path fill="currentColor" d="M3 1 22 12.5 3 24Z"/></svg>
       </button>
     </figure>
     <div class="caption">
-      <span>In-game audio <i>·</i> 37.6 seconds <i>·</i> Stereo</span>
-      <a href="media/strings.mp4" download>Download film ↓</a>
+      <span>In-game audio <i>·</i> 59.2 seconds <i>·</i> Stereo</span>
+      <a href="media/light.mp4" download>Download film ↓</a>
     </div>
     <nav class="chapters" aria-label="Jump to a scene in the film" hidden>
-      <button data-time="0"><time>00:00</time> Three wheels · before</button>
-      <button data-time="11.6"><time>00:11.6</time> Three wheels · after</button>
-      <button data-time="23.2"><time>00:23.2</time> The current · before</button>
-      <button data-time="30.4"><time>00:30.4</time> The current · after</button>
+      <button data-time="0"><time>00:00</time> First mirror · before</button>
+      <button data-time="11.4"><time>00:11.4</time> First mirror · after</button>
+      <button data-time="22.8"><time>00:22.8</time> Second mirror · before</button>
+      <button data-time="30.4"><time>00:30.4</time> Second mirror · after</button>
+      <button data-time="38"><time>00:38</time> The seal · before</button>
+      <button data-time="48.6"><time>00:48.6</time> The seal · after</button>
     </nav>
-    <div class="match" data-pairs="0,11.6 23.2,7.2" hidden>
+    <div class="match" data-pairs="0,11.4 22.8,7.6 38,10.6" hidden>
       <button class="together" type="button" aria-pressed="false">Side by side</button>
       <button class="swap" type="button">Switch to after</button>
       <span>Pause and switch takes to see the same frame in each build.</span>
@@ -107,91 +92,29 @@
     <section class="detail" aria-labelledby="compare">
       <div class="note">
         <p class="eyebrow">A closer look</p>
-        <h2 id="compare">Out of true</h2>
-        <p>These are the game’s own readings from the later take. CROWN stands two quarter turns from its mark, so its string starts furthest out.</p>
-        <p>Each line bends while a hand is on its wheel. Point at the chart to read a moment.</p>
+        <h2 id="compare">Part of the way round</h2>
+        <p>Both frames come a third of a second after the mirror’s wheel is used. In the earlier one the glass already stands at its new angle. In the later one it is half-way there, and the light has not yet reached the far mirror.</p>
+        <p>Drag the divider or use the arrow keys.</p>
       </div>
       <div>
-        <div class="chart" id="strings-chart">
-<svg viewBox="0 0 640 380" role="img" aria-labelledby="chart-title chart-desc">
-<title id="chart-title">How far each string is from true while the wheels are set</title>
-<desc id="chart-desc">Three lines over 11.6 seconds. CROWN starts +140 cents from true, ROOTS +38 and BASIN -55. Each line runs to zero while its wheel is turned, and all three end at zero.</desc>
-<line class="grid" x1="50" x2="626" y1="300.2" y2="300.2"/>
-<text class="tick" x="40" y="304.2" text-anchor="end">-50</text>
-<line class="true" x1="50" x2="626" y1="237.3" y2="237.3"/>
-<text class="tick" x="40" y="241.3" text-anchor="end">0</text>
-<line class="grid" x1="50" x2="626" y1="174.4" y2="174.4"/>
-<text class="tick" x="40" y="178.4" text-anchor="end">+50</text>
-<line class="grid" x1="50" x2="626" y1="111.5" y2="111.5"/>
-<text class="tick" x="40" y="115.5" text-anchor="end">+100</text>
-<line class="grid" x1="50" x2="626" y1="48.6" y2="48.6"/>
-<text class="tick" x="40" y="52.6" text-anchor="end">+150</text>
-<text class="tick" x="50.0" y="360" text-anchor="middle">0 s</text>
-<text class="tick" x="149.3" y="360" text-anchor="middle">2 s</text>
-<text class="tick" x="248.6" y="360" text-anchor="middle">4 s</text>
-<text class="tick" x="347.9" y="360" text-anchor="middle">6 s</text>
-<text class="tick" x="447.2" y="360" text-anchor="middle">8 s</text>
-<text class="tick" x="546.6" y="360" text-anchor="middle">10 s</text>
-<text class="axis" x="50" y="17">Cents from true</text>
-<text class="axis" x="626" y="228.3" text-anchor="end">In tune</text>
-<polyline class="string" stroke="#00a888" points="87.7,61.2 92.7,61.2 97.7,61.2 102.6,61.2 107.6,61.2 112.6,61.2 117.5,61.3 122.5,66.3 127.5,87.3 132.4,119.8 137.4,144.5 142.4,149.2 147.3,149.2 152.3,149.2 157.3,149.2 162.2,149.2 167.2,149.2 172.2,149.2 177.1,163.1 182.1,194.8 187.0,223.7 192.0,235.9 197.0,237.3 201.9,237.3 206.9,237.3 211.9,237.3 216.8,237.3 221.8,237.3 226.8,237.3 231.7,237.3 236.7,237.3 241.7,237.3 246.6,237.3 253.6,237.3 258.6,237.3 265.0,237.3 271.5,237.3 278.4,237.3 283.4,237.3 289.8,237.3 296.3,237.3 303.2,237.3 308.2,237.3 314.7,237.3 321.1,237.3 328.1,237.3 333.0,237.3 339.5,237.3 345.9,237.3 352.9,237.3 357.9,237.3 364.3,237.3 370.8,237.3 377.7,237.3 382.7,237.3 389.1,237.3 395.6,237.3 402.6,237.3 407.5,237.3 414.0,237.3 420.4,237.3 427.4,237.3 432.3,237.3 438.8,237.3 445.3,237.3 452.2,237.3 457.2,237.3 463.6,237.3 470.1,237.3 477.0,237.3 482.0,237.3 488.5,237.3 494.9,237.3 501.9,237.3 506.8,237.3 513.3,237.3 519.7,237.3 526.7,237.3 531.7,237.3 538.1,237.3 544.6,237.3 551.5,237.3 556.5,237.3 562.9,237.3 569.4,237.3 576.3,237.3 581.3,237.3 587.8,237.3 594.2,237.3 601.2,237.3 606.1,237.3 612.6,237.3 619.0,237.3 626.0,237.3"/>
-<polyline class="string" stroke="#338ced" points="87.7,189.5 92.7,189.5 97.7,189.5 102.6,189.5 107.6,189.5 112.6,189.5 117.5,189.5 122.5,189.5 127.5,189.5 132.4,189.5 137.4,189.5 142.4,189.5 147.3,189.5 152.3,189.5 157.3,189.5 162.2,189.5 167.2,189.5 172.2,189.5 177.1,189.5 182.1,189.5 187.0,189.5 192.0,189.5 197.0,189.5 201.9,189.5 206.9,189.5 211.9,189.5 216.8,189.5 221.8,189.5 226.8,189.5 231.7,189.5 236.7,189.5 241.7,189.5 246.6,189.5 253.6,189.5 258.6,189.5 265.0,189.5 271.5,189.5 278.4,189.5 283.4,189.5 289.8,189.5 296.3,189.5 303.2,189.5 308.2,189.5 314.7,189.5 321.1,189.5 328.1,189.5 333.0,189.5 339.5,189.5 345.9,189.5 352.9,189.5 357.9,189.5 364.3,189.5 370.8,189.5 377.7,189.5 382.7,189.5 389.1,189.5 395.6,189.5 402.6,189.5 407.5,189.5 414.0,189.5 420.4,189.5 427.4,189.5 432.3,189.5 438.8,189.5 445.3,189.5 452.2,189.5 457.2,189.5 463.6,189.5 470.1,189.5 477.0,189.5 482.0,189.5 488.5,189.5 494.9,189.5 501.9,189.5 506.8,189.5 513.3,189.5 519.7,189.5 526.7,189.5 531.7,189.5 538.1,189.5 544.6,189.5 551.5,189.9 556.5,200.0 562.9,223.5 569.4,236.2 576.3,237.3 581.3,237.3 587.8,237.3 594.2,237.3 601.2,237.3 606.1,237.3 612.6,237.3 619.0,237.3 626.0,237.3"/>
-<polyline class="string" stroke="#e76624" points="87.7,306.5 92.7,306.5 97.7,306.5 102.6,306.5 107.6,306.5 112.6,306.5 117.5,306.5 122.5,306.5 127.5,306.5 132.4,306.5 137.4,306.5 142.4,306.5 147.3,306.5 152.3,306.5 157.3,306.5 162.2,306.5 167.2,306.5 172.2,306.5 177.1,306.5 182.1,306.5 187.0,306.5 192.0,306.5 197.0,306.5 201.9,306.5 206.9,306.5 211.9,306.5 216.8,306.5 221.8,306.5 226.8,306.5 231.7,306.5 236.7,306.5 241.7,306.5 246.6,306.5 253.6,306.5 258.6,306.5 265.0,306.5 271.5,306.5 278.4,306.5 283.4,306.5 289.8,306.5 296.3,306.5 303.2,306.5 308.2,306.5 314.7,306.5 321.1,306.5 328.1,306.5 333.0,306.5 339.5,306.5 345.9,306.5 352.9,306.5 357.9,306.5 364.3,306.5 370.8,306.5 377.7,291.4 382.7,265.5 389.1,241.4 395.6,237.3 402.6,237.3 407.5,237.3 414.0,237.3 420.4,237.3 427.4,237.3 432.3,237.3 438.8,237.3 445.3,237.3 452.2,237.3 457.2,237.3 463.6,237.3 470.1,237.3 477.0,237.3 482.0,237.3 488.5,237.3 494.9,237.3 501.9,237.3 506.8,237.3 513.3,237.3 519.7,237.3 526.7,237.3 531.7,237.3 538.1,237.3 544.6,237.3 551.5,237.3 556.5,237.3 562.9,237.3 569.4,237.3 576.3,237.3 581.3,237.3 587.8,237.3 594.2,237.3 601.2,237.3 606.1,237.3 612.6,237.3 619.0,237.3 626.0,237.3"/>
-<circle cx="87.7" cy="189.5" r="4.5" fill="#338ced" stroke="#101415" stroke-width="2"/>
-<text class="name" x="99.7" y="180.5">ROOTS</text>
-<circle cx="87.7" cy="306.5" r="4.5" fill="#e76624" stroke="#101415" stroke-width="2"/>
-<text class="name" x="99.7" y="297.5">BASIN</text>
-<circle cx="87.7" cy="61.2" r="4.5" fill="#00a888" stroke="#101415" stroke-width="2"/>
-<text class="name" x="99.7" y="52.2">CROWN</text>
-<line class="cross" x1="0" x2="0" y1="36" y2="338" hidden/>
-<circle class="dot" r="5" fill="#338ced" stroke="#101415" stroke-width="2" hidden/>
-<circle class="dot" r="5" fill="#e76624" stroke="#101415" stroke-width="2" hidden/>
-<circle class="dot" r="5" fill="#00a888" stroke="#101415" stroke-width="2" hidden/>
-<rect class="hit" x="50" y="36" width="576" height="302" fill="transparent"/>
-</svg>
-          <div class="tip" hidden></div>
+        <div class="compare">
+          <img src="media/light-after.jpg" alt="A round mirror on a brass stand at the end of a long pool, turned part of the way between two settings. A shaft of warm light comes across the hall onto its glass." width="1600" height="900" loading="lazy">
+          <img class="prior" src="media/light-before.jpg" alt="The same mirror at the same moment, already standing square at its new setting." width="1600" height="900" loading="lazy">
+          <div class="divider"><span aria-hidden="true">‹&nbsp; ›</span></div>
+          <span class="tag left">Before</span><span class="tag right">After</span>
+          <input aria-label="Percentage of the earlier frame shown" type="range" min="0" max="100" value="45">
         </div>
-        <div class="caption"><span>Act I <i>·</i> The measure of rain</span><span>100 cents is one semitone</span></div>
-        <details class="readings"><summary>The same readings as a table</summary>
-<table><thead><tr><th scope="col">Seconds</th><th scope="col">ROOTS</th><th scope="col">BASIN</th><th scope="col">CROWN</th></tr></thead><tbody>
-<tr><th scope="row">1</th><td>+38</td><td>-55</td><td>+140</td></tr>
-<tr><th scope="row">2</th><td>+38</td><td>-55</td><td>+70</td></tr>
-<tr><th scope="row">3</th><td>+38</td><td>-55</td><td>0</td></tr>
-<tr><th scope="row">4</th><td>+38</td><td>-55</td><td>0</td></tr>
-<tr><th scope="row">5</th><td>+38</td><td>-55</td><td>0</td></tr>
-<tr><th scope="row">6</th><td>+38</td><td>-55</td><td>0</td></tr>
-<tr><th scope="row">7</th><td>+38</td><td>0</td><td>0</td></tr>
-<tr><th scope="row">8</th><td>+38</td><td>0</td><td>0</td></tr>
-<tr><th scope="row">9</th><td>+38</td><td>0</td><td>0</td></tr>
-<tr><th scope="row">10</th><td>+38</td><td>0</td><td>0</td></tr>
-<tr><th scope="row">11</th><td>0</td><td>0</td><td>0</td></tr>
-</tbody></table>
-        </details>
+        <div class="caption"><span>Act I <i>·</i> The last of the sun</span><span><a href="media/light-before.jpg">Before</a> &nbsp;/&nbsp; <a href="media/light-after.jpg">After</a></span></div>
       </div>
     </section>
     <section class="notes" aria-labelledby="changes">
-      <h2 id="changes">In the score</h2>
-      <div><h3>Slack</h3><p>For each quarter turn off its mark a string is out by an amount of its own: 38 cents sharp, 55 flat and 70 sharp. No wrong setting of the three wheels makes a chord.</p></div>
-      <div><h3>True</h3><p>The pitch follows the angle of the wheel, so the note moves while your hand does. Three wheels at their marks leave an open fifth on D. A violin joins it two octaves up.</p></div>
-      <div><h3>The current</h3><p>Test the current on wrong measures and the strings stop at once. They return with the next turn. Test it on the right ones and the chord fades as the harp answers.</p></div>
+      <h2 id="changes">In the hall</h2>
+      <div><h3>The swing</h3><p>A mirror takes two thirds of a second to reach its next setting, and its hand wheel makes a quarter turn with it. The light is traced from the glass as it stands in each frame, so it crosses the walls and the pool on its way.</p></div>
+      <div><h3>The violins</h3><p>Each mirror has a note. The first two sound F and the C above it. The third puts the A between them. A part plays only while the light is falling on its mirror, so a wrong turn takes it away again.</p></div>
+      <div><h3>The seal</h3><p>The doors used to open on the frame a mirror was turned. They now wait for the light to come to rest on the seal. The three violins fade as a piano and harp answer in the same key.</p></div>
     </section>
-    <p class="method">Recorded in two Mac builds on the same path with the same inputs. The four loops are sampled double bass, cello, viola and violin, with a bassoon under the bass. The game plays each one faster or slower. In the recorded mix each string was found within 10 cents of where the game had set it. They play only near the manifold. Left on wrong measures, they fade after half a minute.</p>
+    <p class="method">Recorded in two Mac builds on the same paths with the same inputs. The song that lights the lamp is played before the first shot, out of sight. The three loops are sampled violins, bowed and tremolo. They play only after a mirror has been turned, and fade half a minute after the last turn. The film shows no hand on the mirror’s wheel, and in play there is none yet.</p>
   </main>
-  <script>
-  (()=>{const d={"width":640,"left":50,"right":626,"top":36,"bottom":338,"low":-80,"high":160,"length":11.6,"names":["ROOTS","BASIN","CROWN"],"ink":["#338ced","#e76624","#00a888"],"rows":[[0.76,38.0,-55.0,140.0],[0.86,38.0,-55.0,140.0],[0.96,38.0,-55.0,140.0],[1.06,38.0,-55.0,140.0],[1.16,38.0,-55.0,140.0],[1.26,38.0,-55.0,140.0],[1.36,38.0,-55.0,139.9],[1.46,38.0,-55.0,135.9],[1.56,38.0,-55.0,119.2],[1.66,38.0,-55.0,93.4],[1.76,38.0,-55.0,73.8],[1.86,38.0,-55.0,70.0],[1.96,38.0,-55.0,70.0],[2.06,38.0,-55.0,70.0],[2.16,38.0,-55.0,70.0],[2.26,38.0,-55.0,70.0],[2.36,38.0,-55.0,70.0],[2.46,38.0,-55.0,70.0],[2.56,38.0,-55.0,59.0],[2.66,38.0,-55.0,33.8],[2.76,38.0,-55.0,10.8],[2.86,38.0,-55.0,1.1],[2.96,38.0,-55.0,0.0],[3.06,38.0,-55.0,0.0],[3.16,38.0,-55.0,0.0],[3.26,38.0,-55.0,0.0],[3.36,38.0,-55.0,0.0],[3.46,38.0,-55.0,0.0],[3.56,38.0,-55.0,0.0],[3.66,38.0,-55.0,0.0],[3.76,38.0,-55.0,0.0],[3.86,38.0,-55.0,0.0],[3.96,38.0,-55.0,0.0],[4.1,38.0,-55.0,0.0],[4.2,38.0,-55.0,0.0],[4.33,38.0,-55.0,0.0],[4.46,38.0,-55.0,0.0],[4.6,38.0,-55.0,0.0],[4.7,38.0,-55.0,0.0],[4.83,38.0,-55.0,0.0],[4.96,38.0,-55.0,0.0],[5.1,38.0,-55.0,0.0],[5.2,38.0,-55.0,0.0],[5.33,38.0,-55.0,0.0],[5.46,38.0,-55.0,0.0],[5.6,38.0,-55.0,0.0],[5.7,38.0,-55.0,0.0],[5.83,38.0,-55.0,0.0],[5.96,38.0,-55.0,0.0],[6.1,38.0,-55.0,0.0],[6.2,38.0,-55.0,0.0],[6.33,38.0,-55.0,0.0],[6.46,38.0,-55.0,0.0],[6.6,38.0,-43.0,0.0],[6.7,38.0,-22.4,0.0],[6.83,38.0,-3.2,0.0],[6.96,38.0,0.0,0.0],[7.1,38.0,0.0,0.0],[7.2,38.0,0.0,0.0],[7.33,38.0,0.0,0.0],[7.46,38.0,0.0,0.0],[7.6,38.0,0.0,0.0],[7.7,38.0,0.0,0.0],[7.83,38.0,0.0,0.0],[7.96,38.0,0.0,0.0],[8.1,38.0,0.0,0.0],[8.2,38.0,0.0,0.0],[8.33,38.0,0.0,0.0],[8.46,38.0,0.0,0.0],[8.6,38.0,0.0,0.0],[8.7,38.0,0.0,0.0],[8.83,38.0,0.0,0.0],[8.96,38.0,0.0,0.0],[9.1,38.0,0.0,0.0],[9.2,38.0,0.0,0.0],[9.33,38.0,0.0,0.0],[9.46,38.0,0.0,0.0],[9.6,38.0,0.0,0.0],[9.7,38.0,0.0,0.0],[9.83,38.0,0.0,0.0],[9.96,38.0,0.0,0.0],[10.1,37.7,0.0,0.0],[10.2,29.7,0.0,0.0],[10.33,11.0,0.0,0.0],[10.46,0.9,0.0,0.0],[10.6,0.0,0.0,0.0],[10.7,0.0,0.0,0.0],[10.83,0.0,0.0,0.0],[10.96,0.0,0.0,0.0],[11.1,0.0,0.0,0.0],[11.2,0.0,0.0,0.0],[11.33,0.0,0.0,0.0],[11.46,0.0,0.0,0.0],[11.6,0.0,0.0,0.0]]};const box=document.getElementById('strings-chart');if(!box)return;
-  const svg=box.querySelector('svg'),tip=box.querySelector('.tip'),cross=svg.querySelector('.cross'),dots=[...svg.querySelectorAll('.dot')],hit=svg.querySelector('.hit');
-  const x=t=>d.left+(d.right-d.left)*t/d.length,y=c=>d.top+(d.bottom-d.top)*(d.high-c)/(d.high-d.low);
-  const show=e=>{const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*d.width,t=(px-d.left)/(d.right-d.left)*d.length;
-    let best=d.rows[0];for(const row of d.rows)if(Math.abs(row[0]-t)<Math.abs(best[0]-t))best=row;
-    if(Math.abs(best[0]-t)>.4){hide();return}
-    cross.removeAttribute('hidden');cross.setAttribute('x1',x(best[0]));cross.setAttribute('x2',x(best[0]));
-    dots.forEach((dot,i)=>{dot.removeAttribute('hidden');dot.setAttribute('cx',x(best[0]));dot.setAttribute('cy',y(best[i+1]))});
-    const cents=v=>Math.abs(v)<.5?'in tune':(v>0?'+':'−')+Math.abs(v).toFixed(0)+' cents';
-    tip.innerHTML='<b>'+best[0].toFixed(1)+' s</b>'+d.names.map((n,i)=>'<span><i style="background:'+d.ink[i]+'"></i>'+n+'&nbsp; '+cents(best[i+1])+'</span>').join('<br>');
-    tip.hidden=false;const left=x(best[0])/d.width*r.width;tip.style.left=(left>r.width*.6?left-tip.offsetWidth-4:left+22)+'px'};
-  const hide=()=>{tip.hidden=true;cross.setAttribute('hidden','');dots.forEach(dot=>dot.setAttribute('hidden',''))};
-  hit.addEventListener('pointermove',show);hit.addEventListener('pointerdown',show);hit.addEventListener('pointerleave',hide)})();
-  </script>
   <footer class="shell"><span>HAZE &nbsp; / &nbsp; Build journal</span><a href="#main">Back to the film ↑</a></footer>
 </body>
 </html>
